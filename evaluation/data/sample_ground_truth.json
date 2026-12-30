@@ -1,0 +1,124 @@
+[
+ {
+  "question_id": "Q001",
+  "question": "What is the application fee for a female candidate for one paper in the regular period?",
+  "reference_answer": "The application fee for a female candidate is ₹1000 per paper during the regular period.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   2,
+   18
+  ],
+  "relevant_spans": [
+   "Gender / Category: Female/SC/ST/PwD@ | Regular period: ₹ 1000/- | Extended period: ₹ 1500/-",
+   "Category: Female/SC/ST/PwD* candidates | Regular Period** (Sep 2 – Oct 5, 2026): ₹ 1000 | Extended Period** (Oct 6 – Oct 12, 2026): ₹ 1500 | Special window (10:30AM Oct 15, 2026 -10:29AM Oct 16, 2026 ): ₹ 1500"
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q010",
+  "question": "Which zonal institute does the exam city Bilaspur come under?",
+  "reference_answer": "Two cities are named Bilaspur: Bilaspur in Chhattisgarh comes under IIT Kharagpur, and Bilaspur in Himachal Pradesh comes under IIT Roorkee.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   11
+  ],
+  "relevant_spans": [
+   "Zonal Institutes: IIT Kharagpur | Tentative List of Examination Cities: Chhattisgarh: Bhilai-Durg, Bilaspur, Raipur",
+   "Zonal Institutes: IIT Roorkee | Tentative List of Examination Cities: Himachal Pradesh: Bilaspur, Hamirpur, Kangra, Kullu, Mandi, Palampur, Shimla-Solan, Una"
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q024",
+  "question": "How many General Aptitude questions are there and how many marks do they carry?",
+  "reference_answer": "The General Aptitude section has 10 questions carrying 15 marks in total: five questions of 1 mark each and five questions of 2 marks each.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   27,
+   28
+  ],
+  "relevant_spans": [
+   "Every test paper has 65 questions carrying a total of 100 marks, out of which 10 questions carrying a total of 15 marks will be on General Aptitude (GA), which is intended to test typically language and analytical skills.",
+   "The GA section includes 5 questions carrying 1 mark each and 5 questions carrying 2 marks each."
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q047",
+  "question": "What is the exam date for IIT JAM?",
+  "reference_answer": "I couldn't find that in the brochure.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [],
+  "relevant_spans": [],
+  "answerable": false
+ },
+ {
+  "question_id": "Q049",
+  "question": "How much is the monthly M.Tech. scholarship for GATE-qualified students?",
+  "reference_answer": "I couldn't find that in the brochure.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [],
+  "relevant_spans": [],
+  "answerable": false
+ },
+ {
+  "question_id": "Q052",
+  "question": "What is a Multiple Select Question (MSQ) in GATE 2027?",
+  "reference_answer": "An MSQ is a question with four choices, of which one or more than one choice is correct. It carries 1 or 2 marks.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   27
+  ],
+  "relevant_spans": [
+   "Multiple Select Question (MSQ) carries 1 or 2 marks each. Each MSQ will have choice of four answers, out of which ONE or MORE than ONE choice(s) is/are correct."
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q058",
+  "question": "Why are the marks of multi-session GATE papers normalized?",
+  "reference_answer": "Normalization accounts for differences in the difficulty of the question papers across sessions. It assumes that the distribution of candidates' abilities is the same in every session, which is reasonable because many candidates take these papers and they are allotted to sessions randomly.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   31
+  ],
+  "relevant_spans": [
+   "a suitable normalization is applied to take into account any variation in the difficulty levels of the question papers across sessions.",
+   "The normalization is done based on the assumption that in multi-session GATE papers, the distribution of abilities of candidates is the same across the sessions."
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q063",
+  "question": "How much does a female candidate pay in total to apply for two papers during the extended period?",
+  "reference_answer": "₹3000: the extended-period fee for a female candidate is ₹1500 per paper, and the fee for two papers is twice that of a single paper.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   2,
+   18
+  ],
+  "relevant_spans": [
+   "Gender / Category: Female/SC/ST/PwD@ | Regular period: ₹ 1000/- | Extended period: ₹ 1500/-",
+   "Extended Period** (Oct 6 – Oct 12, 2026): ₹ 1500",
+   "#For two papers, the fee payable is twice that of a single paper.",
+   "For two papers, the fee payable will be twice that of a single paper."
+  ],
+  "answerable": true
+ }
+]

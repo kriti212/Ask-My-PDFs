@@ -1,0 +1,302 @@
+[
+  {
+    "question_id": "Q1",
+    "question": "What is the application fee for a female candidate for one paper in the regular period?",
+    "reference_answer": "The application fee for a female candidate is ₹1000 per paper during the regular period.",
+    "relevant_chunk_ids": [6, 230]
+  },
+  {
+    "question_id": "Q2",
+    "question": "What is the last date to apply without a late fee?",
+    "reference_answer": "The last date to apply without a late fee is Monday, October 5, 2026, when the regular application period closes.",
+    "relevant_chunk_ids": [3, 29, 34]
+  },
+  {
+    "question_id": "Q3",
+    "question": "Which institute is organizing GATE 2027?",
+    "reference_answer": "GATE 2027 is being organized by the Indian Institute of Technology Madras (IIT Madras), which is the Organizing Institute.",
+    "relevant_chunk_ids": [26, 61, 62, 109]
+  },
+  {
+    "question_id": "Q4",
+    "question": "On which date will candidates be notified of their exam city?",
+    "reference_answer": "Candidates will be notified of their exam city on January 04, 2027.",
+    "relevant_chunk_ids": [40]
+  },
+  {
+    "question_id": "Q5",
+    "question": "What are the timings of the two exam sessions?",
+    "reference_answer": "The forenoon session is held from 9:30 AM to 12:30 PM, and the afternoon session is held from 2:30 PM to 5:30 PM.",
+    "relevant_chunk_ids": [42]
+  },
+  {
+    "question_id": "Q6",
+    "question": "What is the last date to rectify defects in my application?",
+    "reference_answer": "The last date to rectify scrutiny defects in the GATE 2027 application is 31st October 2026.",
+    "relevant_chunk_ids": [38]
+  },
+  {
+    "question_id": "Q7",
+    "question": "How much is deducted for a wrong answer to a 2-mark MCQ?",
+    "reference_answer": "For a wrong answer to a 2-mark MCQ, 2/3 of a mark is deducted.",
+    "relevant_chunk_ids": [58, 268]
+  },
+  {
+    "question_id": "Q8",
+    "question": "Is there negative marking or partial marking in MSQ questions?",
+    "reference_answer": "No, there is no negative marking for a wrong answer to an MSQ, and there is also no partial marking.",
+    "relevant_chunk_ids": [58, 269]
+  },
+  {
+    "question_id": "Q9",
+    "question": "How long is the GATE 2027 score valid?",
+    "reference_answer": "The GATE 2027 score remains valid for three years from the date of announcement of the results.",
+    "relevant_chunk_ids": [32, 60, 296]
+  },
+  {
+    "question_id": "Q10",
+    "question": "Which zonal institute does the exam city Bilaspur come under?",
+    "reference_answer": "Two cities are named Bilaspur: Bilaspur in Chhattisgarh comes under IIT Kharagpur, and Bilaspur in Himachal Pradesh comes under IIT Roorkee.",
+    "relevant_chunk_ids": [98, 111]
+  },
+  {
+    "question_id": "Q11",
+    "question": "What is the email address of the IIT Kanpur GATE office?",
+    "reference_answer": "The email address of the IIT Kanpur GATE office is gate@iitk.ac.in.",
+    "relevant_chunk_ids": [96]
+  },
+  {
+    "question_id": "Q12",
+    "question": "What minimum weightage do MoE guidelines give to GATE performance in postgraduate admission?",
+    "reference_answer": "The MoE guidelines prescribe a minimum of 70% weightage to the candidate's performance in GATE for postgraduate admission.",
+    "relevant_chunk_ids": [116]
+  },
+  {
+    "question_id": "Q13",
+    "question": "Is a student in the third year of a B.Tech. programme eligible to appear for GATE 2027?",
+    "reference_answer": "Yes, a student in the third year of a B.Tech. programme is eligible to appear for GATE 2027, as candidates in the third or higher year of an undergraduate degree can apply.",
+    "relevant_chunk_ids": [27, 122, 123]
+  },
+  {
+    "question_id": "Q14",
+    "question": "Is there an age limit for appearing in GATE 2027?",
+    "reference_answer": "No, there is no age limit to appear for GATE 2027.",
+    "relevant_chunk_ids": [27]
+  },
+  {
+    "question_id": "Q15",
+    "question": "How many exam city choices can a candidate give, and can they be from different zones?",
+    "reference_answer": "A candidate can choose three exam cities, and all three must be from the same GATE 2027 zone, not from different zones.",
+    "relevant_chunk_ids": [139]
+  },
+  {
+    "question_id": "Q16",
+    "question": "What is the paper code for Food Technology in GATE 2027?",
+    "reference_answer": "The paper code for Food Technology is XE6 as a section of Engineering Sciences (XE) and XL5 as a section of Life Sciences (XL).",
+    "relevant_chunk_ids": [177, 193]
+  },
+  {
+    "question_id": "Q17",
+    "question": "Can I still appear for Textile Engineering and Fibre Science as a separate TF paper?",
+    "reference_answer": "No, from GATE 2027 Textile Engineering and Fibre Science is no longer a separate TF paper; it is a section of the XE paper with the code XE9.",
+    "relevant_chunk_ids": [26, 62, 180]
+  },
+  {
+    "question_id": "Q18",
+    "question": "If DA is my primary paper, which papers can I choose as the second paper?",
+    "reference_answer": "If DA is your primary paper, you can choose CS, EC, EE, MA, ME, PH, RA, ST or XE as the second paper.",
+    "relevant_chunk_ids": [207]
+  },
+  {
+    "question_id": "Q19",
+    "question": "What is the application fee for a general category male candidate during the extended period?",
+    "reference_answer": "The application fee for a general category male candidate during the extended period is ₹2500 per paper.",
+    "relevant_chunk_ids": [7, 231]
+  },
+  {
+    "question_id": "Q20",
+    "question": "Are there any international exam centres for GATE 2027?",
+    "reference_answer": "No, there are no international exam centres for GATE 2027, so candidates from abroad have to travel to India to appear for the test.",
+    "relevant_chunk_ids": [229]
+  },
+  {
+    "question_id": "Q21",
+    "question": "Will the admit card be sent to me by post?",
+    "reference_answer": "No, the admit card will not be sent by post or email; candidates have to download it from the GOAPS portal and bring a printed copy to the exam.",
+    "relevant_chunk_ids": [120, 263]
+  },
+  {
+    "question_id": "Q22",
+    "question": "Where should I contact if I have a query related to the test?",
+    "reference_answer": "First check the FAQs on the GATE 2027 website, and if your query is still not resolved, contact the coordinating GATE office of your zone, whose contact details are given in Table 1.",
+    "relevant_chunk_ids": [264]
+  },
+  {
+    "question_id": "Q23",
+    "question": "Can I carry my own scientific calculator into the exam hall?",
+    "reference_answer": "No, you cannot carry your own calculator, as physical calculators are strictly prohibited; only the on-screen virtual scientific calculator can be used.",
+    "relevant_chunk_ids": [26, 265, 313]
+  },
+  {
+    "question_id": "Q24",
+    "question": "How many General Aptitude questions are there and how many marks do they carry?",
+    "reference_answer": "The General Aptitude section has 10 questions carrying 15 marks in total: five questions of 1 mark each and five questions of 2 marks each.",
+    "relevant_chunk_ids": [273, 274]
+  },
+  {
+    "question_id": "Q25",
+    "question": "When must a candidate choose between Geology and Geophysics in the GG paper?",
+    "reference_answer": "The choice between Geology and Geophysics must be made while filling the online application form, and it cannot be made in the examination hall.",
+    "relevant_chunk_ids": [277, 286]
+  },
+  {
+    "question_id": "Q26",
+    "question": "What are the qualifying marks for SC/ST/PwD candidates relative to the general category?",
+    "reference_answer": "The qualifying marks for SC/ST/PwD candidates are two-thirds (2/3) of the qualifying marks for the general category.",
+    "relevant_chunk_ids": [295]
+  },
+  {
+    "question_id": "Q27",
+    "question": "Which topics are covered under Farm Power's Sources of Power in the AG syllabus?",
+    "reference_answer": "The sources of power on the farm are human, animal, mechanical, electrical, wind, solar and biomass, along with bio-fuels and their use in farm mechanization.",
+    "relevant_chunk_ids": [320]
+  },
+  {
+    "question_id": "Q28",
+    "question": "What topics are included in Climatology and Environmentally Responsive Design in the AR syllabus?",
+    "reference_answer": "It covers climatic factors, solar architecture, thermal comfort, passive design, building energy audit and performance simulation, renewable energy, building rating systems, kinetic architecture and sustainable building technologies.",
+    "relevant_chunk_ids": [327]
+  },
+  {
+    "question_id": "Q29",
+    "question": "Which network theorems are listed under Electrical Circuits in the Biomedical Engineering syllabus?",
+    "reference_answer": "The network theorems listed under Electrical Circuits are superposition, Thevenin, Norton, maximum power transfer and reciprocity.",
+    "relevant_chunk_ids": [335]
+  },
+  {
+    "question_id": "Q30",
+    "question": "Which types of enzyme inhibition are in the Biotechnology syllabus?",
+    "reference_answer": "The Biotechnology syllabus includes competitive, non-competitive and uncompetitive enzyme inhibition.",
+    "relevant_chunk_ids": [338]
+  },
+  {
+    "question_id": "Q31",
+    "question": "Is Principal Component Analysis part of the Chemical Engineering syllabus?",
+    "reference_answer": "Yes, Principal Component Analysis is part of the Chemical Engineering syllabus, under Fundamentals of AI/ML in the Engineering Mathematics section.",
+    "relevant_chunk_ids": [350]
+  },
+  {
+    "question_id": "Q32",
+    "question": "What topics are covered in Compiler Design in the CS syllabus?",
+    "reference_answer": "Compiler Design covers lexical analysis, parsing, syntax-directed translation, runtime environments, intermediate code generation, local optimisation and data flow analyses such as constant propagation, liveness analysis and common subexpression elimination.",
+    "relevant_chunk_ids": [355]
+  },
+  {
+    "question_id": "Q33",
+    "question": "Which unsupervised learning methods are in the DA syllabus?",
+    "reference_answer": "The unsupervised learning topics are clustering algorithms (k-means/k-medoid and hierarchical clustering with single or multiple linkage), dimensionality reduction and principal component analysis.",
+    "relevant_chunk_ids": [367]
+  },
+  {
+    "question_id": "Q34",
+    "question": "What are the four sections of the General Aptitude syllabus?",
+    "reference_answer": "The four sections of the General Aptitude syllabus are Verbal Aptitude, Quantitative Aptitude, Analytical Aptitude and Spatial Aptitude.",
+    "relevant_chunk_ids": [387]
+  },
+  {
+    "question_id": "Q35",
+    "question": "Which orthonormalization process and which uniform convergence theorem are named in the Mathematics (MA) syllabus?",
+    "reference_answer": "The Mathematics syllabus names the Gram-Schmidt orthonormalization process and, for uniform convergence, the Ascoli-Arzela theorem.",
+    "relevant_chunk_ids": [409]
+  },
+  {
+    "question_id": "Q36",
+    "question": "Which electrochemistry topics are in the Metallurgical Engineering thermodynamics syllabus?",
+    "reference_answer": "The electrochemistry topics are single electrode potential, electrochemical cells, the Nernst equation and potential-pH diagrams.",
+    "relevant_chunk_ids": [423, 424]
+  },
+  {
+    "question_id": "Q37",
+    "question": "What does the Classical Mechanics section of the Physics syllabus say about the special theory of relativity?",
+    "reference_answer": "Under the special theory of relativity, the syllabus covers Lorentz transformations, relativistic kinematics and mass-energy equivalence.",
+    "relevant_chunk_ids": [441]
+  },
+  {
+    "question_id": "Q38",
+    "question": "Which molecular weight averages are to be determined in XE5 Polymer Characterization?",
+    "reference_answer": "The molecular weight averages to be determined are the number average, weight average, viscosity average and Z-average molecular weights.",
+    "relevant_chunk_ids": [473]
+  },
+  {
+    "question_id": "Q39",
+    "question": "Which special correlation methods are in the XH Psychology syllabus?",
+    "reference_answer": "The special correlation methods in the XH Psychology syllabus are biserial, point biserial, tetrachoric and phi coefficient.",
+    "relevant_chunk_ids": [511]
+  },
+  {
+    "question_id": "Q40",
+    "question": "Which plant families are named under Plant Systematics in the XL Botany syllabus?",
+    "reference_answer": "The plant families named are Apiaceae, Apocynaceae, Asteraceae, Lamiaceae, Myrtaceae, Solanaceae, Verbenaceae, Poaceae and Orchidaceae.",
+    "relevant_chunk_ids": [525]
+  },
+  {
+    "question_id": "Q41",
+    "question": "Which of Coulomb's law, Faraday's law and Biot-Savart's law are in the EE syllabus, and under which section?",
+    "reference_answer": "All three laws (Coulomb's, Faraday's and Biot-Savart's) are in the EE syllabus under Section 3: Electromagnetic Fields.",
+    "relevant_chunk_ids": [373]
+  },
+  {
+    "question_id": "Q42",
+    "question": "Which types of natural selection are given as examples in the Ecology and Evolution syllabus?",
+    "reference_answer": "The examples of types of natural selection given in the syllabus are stabilizing, directional and disruptive selection.",
+    "relevant_chunk_ids": [383, 384]
+  },
+  {
+    "question_id": "Q43",
+    "question": "Which geodesy topics are in the Geophysics part of the GG syllabus?",
+    "reference_answer": "The geodesy topics are the gravitational field of the Earth, Clairaut's theorem, size and shape of the Earth, geoid, ellipsoid, geodetic reference systems, datum and GPS.",
+    "relevant_chunk_ids": [397]
+  },
+  {
+    "question_id": "Q44",
+    "question": "Which topics does the Petroleum Exploration section of the PE syllabus cover?",
+    "reference_answer": "The section covers the classification and description of common rocks, the origin, migration and accumulation of petroleum, exploration methods, and petroleum resource classification and evaluation.",
+    "relevant_chunk_ids": [436, 437]
+  },
+  {
+    "question_id": "Q45",
+    "question": "Is Control Systems part of the Electrical or the Mechanical part of the Robotics and Automation paper?",
+    "reference_answer": "Control Systems is part of the Electrical Engineering part (Part B1) of the Robotics and Automation paper, listed as Section B1.3.",
+    "relevant_chunk_ids": [455]
+  },
+  {
+    "question_id": "Q46",
+    "question": "Which spinning processes for preparing fibres from dope are listed in the XE9 Textile Fibres syllabus?",
+    "reference_answer": "The spinning processes listed are wet spinning, dry spinning, dry-jet-wet spinning and gel spinning.",
+    "relevant_chunk_ids": [484]
+  },
+  {
+    "question_id": "Q47",
+    "question": "What is the exam date for IIT JAM?",
+    "reference_answer": "I couldn't find that in the brochure.",
+    "relevant_chunk_ids": []
+  },
+  {
+    "question_id": "Q48",
+    "question": "What is the hostel fee at IIT Madras?",
+    "reference_answer": "I couldn't find that in the brochure.",
+    "relevant_chunk_ids": []
+  },
+  {
+    "question_id": "Q49",
+    "question": "How much is the monthly M.Tech. scholarship for GATE-qualified students?",
+    "reference_answer": "I couldn't find that in the brochure.",
+    "relevant_chunk_ids": []
+  },
+  {
+    "question_id": "Q50",
+    "question": "What was the GATE 2026 qualifying cutoff for Computer Science?",
+    "reference_answer": "I couldn't find that in the brochure.",
+    "relevant_chunk_ids": []
+  }
+]

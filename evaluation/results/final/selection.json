@@ -1,0 +1,612 @@
+{
+  "runs": {
+    "chunking": "evaluation/results/chunking/20261229-124753",
+    "retrieval_methods": "evaluation/results/retrieval_methods/20261229-133612",
+    "reranker": "evaluation/results/reranker/20261229-184924",
+    "ragas": "evaluation/results/ragas/20261229-190822"
+  },
+  "depth_tests": {
+    "paired_vs_depth15": {
+      "R1": {
+        "recall@3": {
+          "wins": 0,
+          "losses": 3,
+          "ties": 61,
+          "p": 0.25
+        },
+        "precision@5": {
+          "wins": 0,
+          "losses": 7,
+          "ties": 57,
+          "p": 0.0156
+        },
+        "mrr@5": {
+          "wins": 2,
+          "losses": 9,
+          "ties": 53,
+          "p": 0.0654
+        },
+        "ndcg@5": {
+          "wins": 6,
+          "losses": 19,
+          "ties": 39,
+          "p": 0.0146
+        }
+      },
+      "R2_top10": {
+        "recall@3": {
+          "wins": 0,
+          "losses": 1,
+          "ties": 63,
+          "p": 1.0
+        },
+        "precision@5": {
+          "wins": 0,
+          "losses": 2,
+          "ties": 62,
+          "p": 0.5
+        },
+        "mrr@5": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 64,
+          "p": 1.0
+        },
+        "ndcg@5": {
+          "wins": 0,
+          "losses": 4,
+          "ties": 60,
+          "p": 0.125
+        }
+      },
+      "R2": {
+        "recall@3": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 64,
+          "p": 1.0
+        },
+        "precision@5": {
+          "wins": 4,
+          "losses": 0,
+          "ties": 60,
+          "p": 0.125
+        },
+        "mrr@5": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 64,
+          "p": 1.0
+        },
+        "ndcg@5": {
+          "wins": 4,
+          "losses": 0,
+          "ties": 60,
+          "p": 0.125
+        }
+      }
+    },
+    "recall@3_lost_vs_depth15": {
+      "R1": [
+        "Q055",
+        "Q063",
+        "Q065"
+      ],
+      "R2_top10": [
+        "Q063"
+      ],
+      "R2_top15": [],
+      "R2": []
+    }
+  },
+  "chunking_recall@3_losses": {
+    "C1": [],
+    "C2": [
+      "Q035"
+    ],
+    "C3": [],
+    "C4": [],
+    "P1": []
+  },
+  "chunking_paired_vs_P1": {
+    "C1": {
+      "recall@3": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 64,
+        "p": 1.0
+      },
+      "precision@5": {
+        "wins": 1,
+        "losses": 1,
+        "ties": 62,
+        "p": 1.0
+      },
+      "mrr@5": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 64,
+        "p": 1.0
+      },
+      "ndcg@5": {
+        "wins": 1,
+        "losses": 0,
+        "ties": 63,
+        "p": 1.0
+      }
+    },
+    "C2": {
+      "recall@3": {
+        "wins": 0,
+        "losses": 1,
+        "ties": 63,
+        "p": 1.0
+      },
+      "precision@5": {
+        "wins": 11,
+        "losses": 6,
+        "ties": 47,
+        "p": 0.3323
+      },
+      "mrr@5": {
+        "wins": 2,
+        "losses": 2,
+        "ties": 60,
+        "p": 1.0
+      },
+      "ndcg@5": {
+        "wins": 11,
+        "losses": 8,
+        "ties": 45,
+        "p": 0.6476
+      }
+    },
+    "C3": {
+      "recall@3": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 64,
+        "p": 1.0
+      },
+      "precision@5": {
+        "wins": 3,
+        "losses": 6,
+        "ties": 55,
+        "p": 0.5078
+      },
+      "mrr@5": {
+        "wins": 0,
+        "losses": 5,
+        "ties": 59,
+        "p": 0.0625
+      },
+      "ndcg@5": {
+        "wins": 8,
+        "losses": 7,
+        "ties": 49,
+        "p": 1.0
+      }
+    },
+    "C4": {
+      "recall@3": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 64,
+        "p": 1.0
+      },
+      "precision@5": {
+        "wins": 4,
+        "losses": 6,
+        "ties": 54,
+        "p": 0.7539
+      },
+      "mrr@5": {
+        "wins": 0,
+        "losses": 3,
+        "ties": 61,
+        "p": 0.25
+      },
+      "ndcg@5": {
+        "wins": 9,
+        "losses": 5,
+        "ties": 50,
+        "p": 0.424
+      }
+    }
+  },
+  "end_to_end": {
+    "run": "evaluation/results/ragas/20261229-190822",
+    "questions": 16,
+    "answerable": 12,
+    "ragas_answerable_mean": {
+      "faithfulness": 0.757,
+      "answer_relevancy": 0.91,
+      "answer_correctness": 0.713,
+      "context_precision": 0.986,
+      "context_recall": 1.0
+    },
+    "unanswerable_refused": "2/4",
+    "answerable_refused": "0/12",
+    "manual_verdicts": {
+      "correct": 10,
+      "incomplete": 1,
+      "mostly correct": 1,
+      "no refusal (tangential)": 1,
+      "correct refusal": 2,
+      "no refusal (misleading)": 1
+    },
+    "answer_seconds_median": 14.5,
+    "judge": "gemma4:e2b",
+    "generator": "gemma4:e2b",
+    "index": "production index (chunker P1)"
+  },
+  "rows": [
+    {
+      "experiment": "chunking",
+      "config_id": "P1",
+      "description": "350/50 tokens, production chunker",
+      "chunk_tokens": 350,
+      "overlap_tokens": 50,
+      "chunker": "production",
+      "retrieval": "hybrid RRF k=60",
+      "reranker": "on",
+      "rerank_depth": 15,
+      "top_k": 3,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "precision@1": 0.9688,
+      "precision@3": 0.5625,
+      "precision@5": 0.3844,
+      "mrr@5": 0.9818,
+      "ndcg@5": 0.9138,
+      "candidate_recall@20": null,
+      "first_stage_ms": 40.0,
+      "rerank_ms": 1322.3,
+      "retrieval_ms": 1362.3,
+      "chunks": 539,
+      "chunks_over_limit": 65,
+      "max_chunk_tokens": 400,
+      "llm_context_tokens": 748.2,
+      "indexing_s": 59.96,
+      "source": "evaluation/results/chunking/20261229-124753",
+      "end_to_end_evaluated": true,
+      "e2e_faithfulness": 0.757,
+      "e2e_answer_correctness": 0.713,
+      "e2e_manual_correct": "10/12 correct, 2 incomplete",
+      "decision": "selected",
+      "reason": "R@3 1.000; ranking equal to C1 (no significant difference); the only chunking with end-to-end evidence; already deployed (no re-index); largest chunk 400 tokens, under the 512-token model limit",
+      "guardrail_recall@3": "pass"
+    },
+    {
+      "experiment": "chunking",
+      "config_id": "C1",
+      "description": "350/50 tokens, strict chunker",
+      "chunk_tokens": 350,
+      "overlap_tokens": 50,
+      "chunker": "strict",
+      "retrieval": "hybrid RRF k=60",
+      "reranker": "on",
+      "rerank_depth": 15,
+      "top_k": 3,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "precision@1": 0.9688,
+      "precision@3": 0.5625,
+      "precision@5": 0.3875,
+      "mrr@5": 0.9818,
+      "ndcg@5": 0.9194,
+      "candidate_recall@20": null,
+      "first_stage_ms": 37.5,
+      "rerank_ms": 1268.9,
+      "retrieval_ms": 1306.5,
+      "chunks": 554,
+      "chunks_over_limit": 0,
+      "max_chunk_tokens": 350,
+      "llm_context_tokens": 721.5,
+      "indexing_s": 54.72,
+      "source": "evaluation/results/chunking/20261229-124753",
+      "end_to_end_evaluated": false,
+      "decision": "equivalent",
+      "reason": "same quality as P1 and ~55 ms faster (within run-to-run noise); needs a chunker change in ingest.py and a re-index; no end-to-end run",
+      "guardrail_recall@3": "pass"
+    },
+    {
+      "experiment": "chunking",
+      "config_id": "C2",
+      "description": "250/50 tokens, strict chunker",
+      "chunk_tokens": 250,
+      "overlap_tokens": 50,
+      "chunker": "strict",
+      "retrieval": "hybrid RRF k=60",
+      "reranker": "on",
+      "rerank_depth": 15,
+      "top_k": 3,
+      "recall@3": 0.9922,
+      "recall@5": 1.0,
+      "precision@1": 0.9688,
+      "precision@3": 0.5677,
+      "precision@5": 0.4031,
+      "mrr@5": 0.9844,
+      "ndcg@5": 0.9217,
+      "candidate_recall@20": null,
+      "first_stage_ms": 38.4,
+      "rerank_ms": 912.6,
+      "retrieval_ms": 951.0,
+      "chunks": 678,
+      "chunks_over_limit": 0,
+      "max_chunk_tokens": 250,
+      "llm_context_tokens": 555.8,
+      "indexing_s": 52.42,
+      "source": "evaluation/results/chunking/20261229-124753",
+      "end_to_end_evaluated": false,
+      "decision": "rejected (guardrail)",
+      "reason": "fastest and best nDCG@5, but loses a fact in the top 3 (Q035); no end-to-end run",
+      "guardrail_recall@3": "fail"
+    },
+    {
+      "experiment": "chunking",
+      "config_id": "C3",
+      "description": "500/50 tokens, strict chunker",
+      "chunk_tokens": 500,
+      "overlap_tokens": 50,
+      "chunker": "strict",
+      "retrieval": "hybrid RRF k=60",
+      "reranker": "on",
+      "rerank_depth": 15,
+      "top_k": 3,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "precision@1": 0.8906,
+      "precision@3": 0.5677,
+      "precision@5": 0.375,
+      "mrr@5": 0.9427,
+      "ndcg@5": 0.9038,
+      "candidate_recall@20": null,
+      "first_stage_ms": 37.4,
+      "rerank_ms": 1803.7,
+      "retrieval_ms": 1841.1,
+      "chunks": 472,
+      "chunks_over_limit": 0,
+      "max_chunk_tokens": 500,
+      "llm_context_tokens": 939.1,
+      "indexing_s": 58.76,
+      "source": "evaluation/results/chunking/20261229-124753",
+      "end_to_end_evaluated": false,
+      "decision": "equivalent, not selected",
+      "reason": "no significant difference, but worse on every direction that matters: rank 1 lost on 5 questions, none gained (MRR@5 p = 0.06), 30% more LLM tokens, slowest re-ranking; needs a re-index",
+      "guardrail_recall@3": "pass"
+    },
+    {
+      "experiment": "chunking",
+      "config_id": "C4",
+      "description": "500/100 tokens, strict chunker",
+      "chunk_tokens": 500,
+      "overlap_tokens": 100,
+      "chunker": "strict",
+      "retrieval": "hybrid RRF k=60",
+      "reranker": "on",
+      "rerank_depth": 15,
+      "top_k": 3,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "precision@1": 0.9219,
+      "precision@3": 0.5625,
+      "precision@5": 0.3781,
+      "mrr@5": 0.9583,
+      "ndcg@5": 0.9134,
+      "candidate_recall@20": null,
+      "first_stage_ms": 33.9,
+      "rerank_ms": 1567.3,
+      "retrieval_ms": 1601.2,
+      "chunks": 477,
+      "chunks_over_limit": 0,
+      "max_chunk_tokens": 500,
+      "llm_context_tokens": 947.7,
+      "indexing_s": 55.95,
+      "source": "evaluation/results/chunking/20261229-124753",
+      "end_to_end_evaluated": false,
+      "decision": "equivalent, not selected",
+      "reason": "no significant difference; rank 1 lost on 3 questions, none gained; more LLM tokens and slower re-ranking; needs a re-index",
+      "guardrail_recall@3": "pass"
+    },
+    {
+      "experiment": "retrieval_method",
+      "config_id": "bm25",
+      "description": "BM25 + re-rank",
+      "chunk_tokens": 350,
+      "overlap_tokens": 50,
+      "chunker": "strict",
+      "retrieval": "BM25",
+      "reranker": "on",
+      "rerank_depth": 15,
+      "top_k": 3,
+      "recall@3": 0.9922,
+      "recall@5": 0.9922,
+      "precision@1": 0.9688,
+      "precision@3": 0.5573,
+      "precision@5": 0.3813,
+      "mrr@5": 0.9818,
+      "ndcg@5": 0.9143,
+      "candidate_recall@20": 1.0,
+      "candidate_mrr@5": 0.8453,
+      "first_stage_ms": 1.4,
+      "rerank_ms": 1368.3543,
+      "retrieval_ms": 1369.5,
+      "source": "evaluation/results/retrieval_methods/20261229-133612",
+      "end_to_end_evaluated": false,
+      "decision": "rejected (guardrail)",
+      "reason": "ties hybrid on 63/64 questions after re-ranking but loses Q063's second fact in the top 3; candidate MRR@5 0.845 vs 0.918 (p = 0.03); weaker on paraphrases",
+      "guardrail_recall@3": "fail"
+    },
+    {
+      "experiment": "retrieval_method",
+      "config_id": "dense",
+      "description": "dense BGE + re-rank",
+      "chunk_tokens": 350,
+      "overlap_tokens": 50,
+      "chunker": "strict",
+      "retrieval": "dense BGE",
+      "reranker": "on",
+      "rerank_depth": 15,
+      "top_k": 3,
+      "recall@3": 0.9688,
+      "recall@5": 0.9688,
+      "precision@1": 0.9531,
+      "precision@3": 0.5469,
+      "precision@5": 0.375,
+      "mrr@5": 0.9583,
+      "ndcg@5": 0.8893,
+      "candidate_recall@20": 0.9688,
+      "candidate_mrr@5": 0.8815,
+      "first_stage_ms": 37.1,
+      "rerank_ms": 1093.6957,
+      "retrieval_ms": 1125.1,
+      "source": "evaluation/results/retrieval_methods/20261229-133612",
+      "end_to_end_evaluated": false,
+      "decision": "rejected (guardrail)",
+      "reason": "misses Q020 and Q055 entirely (candidate R@20 0.969)",
+      "guardrail_recall@3": "fail"
+    },
+    {
+      "experiment": "retrieval_method",
+      "config_id": "hybrid",
+      "description": "hybrid RRF k=60 + re-rank",
+      "chunk_tokens": 350,
+      "overlap_tokens": 50,
+      "chunker": "strict",
+      "retrieval": "hybrid RRF k=60",
+      "reranker": "on",
+      "rerank_depth": 15,
+      "top_k": 3,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "precision@1": 0.9688,
+      "precision@3": 0.5625,
+      "precision@5": 0.3875,
+      "mrr@5": 0.9818,
+      "ndcg@5": 0.9194,
+      "candidate_recall@20": 1.0,
+      "candidate_mrr@5": 0.918,
+      "first_stage_ms": 38.9,
+      "rerank_ms": 1245.6043,
+      "retrieval_ms": 1282.1,
+      "source": "evaluation/results/retrieval_methods/20261229-133612",
+      "end_to_end_evaluated": false,
+      "decision": "selected",
+      "reason": "only method with candidate R@20 = 1.000 and final R@5 = 1.000; best candidate MRR@5 (vs BM25 p = 0.03); +37 ms",
+      "guardrail_recall@3": "pass"
+    },
+    {
+      "experiment": "reranker",
+      "config_id": "R1",
+      "description": "no re-ranker",
+      "chunk_tokens": 350,
+      "overlap_tokens": 50,
+      "chunker": "strict",
+      "retrieval": "hybrid RRF k=60",
+      "reranker": "off",
+      "rerank_depth": null,
+      "top_k": 3,
+      "recall@3": 0.9688,
+      "recall@5": 0.9844,
+      "precision@1": 0.8594,
+      "precision@3": 0.5312,
+      "precision@5": 0.3594,
+      "mrr@5": 0.918,
+      "ndcg@5": 0.856,
+      "candidate_recall@20": 1.0,
+      "first_stage_ms": 40.4664,
+      "rerank_ms": 0.0,
+      "retrieval_ms": 40.5,
+      "source": "evaluation/results/reranker/20261229-184924",
+      "end_to_end_evaluated": false,
+      "decision": "rejected (guardrail)",
+      "reason": "loses a fact in the top 3 on Q055, Q063 and Q065; P@5 and nDCG@5 significantly worse than re-ranking 15 (p = 0.016, 0.015)",
+      "guardrail_recall@3": "fail"
+    },
+    {
+      "experiment": "reranker",
+      "config_id": "R2_top10",
+      "description": "re-rank top 10",
+      "chunk_tokens": 350,
+      "overlap_tokens": 50,
+      "chunker": "strict",
+      "retrieval": "hybrid RRF k=60",
+      "reranker": "on",
+      "rerank_depth": 10,
+      "top_k": 3,
+      "recall@3": 0.9922,
+      "recall@5": 0.9922,
+      "precision@1": 0.9688,
+      "precision@3": 0.5573,
+      "precision@5": 0.3813,
+      "mrr@5": 0.9818,
+      "ndcg@5": 0.9142,
+      "candidate_recall@20": 1.0,
+      "first_stage_ms": 40.4664,
+      "rerank_ms": 768.7625,
+      "retrieval_ms": 808.4,
+      "source": "evaluation/results/reranker/20261229-184924",
+      "end_to_end_evaluated": false,
+      "decision": "rejected (guardrail)",
+      "reason": "saves ~450 ms but loses a fact in the top 3 (Q063)",
+      "guardrail_recall@3": "fail"
+    },
+    {
+      "experiment": "reranker",
+      "config_id": "R2_top15",
+      "description": "re-rank top 15",
+      "chunk_tokens": 350,
+      "overlap_tokens": 50,
+      "chunker": "strict",
+      "retrieval": "hybrid RRF k=60",
+      "reranker": "on",
+      "rerank_depth": 15,
+      "top_k": 3,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "precision@1": 0.9688,
+      "precision@3": 0.5625,
+      "precision@5": 0.3875,
+      "mrr@5": 0.9818,
+      "ndcg@5": 0.9194,
+      "candidate_recall@20": 1.0,
+      "first_stage_ms": 40.4664,
+      "rerank_ms": 1225.3156,
+      "retrieval_ms": 1261.4,
+      "source": "evaluation/results/reranker/20261229-184924",
+      "end_to_end_evaluated": false,
+      "decision": "selected",
+      "reason": "R@3 1.000; same MRR@5 as depth 20; differences to depth 20 not significant; ~530 ms faster than depth 20",
+      "guardrail_recall@3": "pass"
+    },
+    {
+      "experiment": "reranker",
+      "config_id": "R2",
+      "description": "re-rank top 20",
+      "chunk_tokens": 350,
+      "overlap_tokens": 50,
+      "chunker": "strict",
+      "retrieval": "hybrid RRF k=60",
+      "reranker": "on",
+      "rerank_depth": 20,
+      "top_k": 3,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "precision@1": 0.9688,
+      "precision@3": 0.5677,
+      "precision@5": 0.4,
+      "mrr@5": 0.9818,
+      "ndcg@5": 0.9285,
+      "candidate_recall@20": 1.0,
+      "first_stage_ms": 40.4664,
+      "rerank_ms": 1754.1471,
+      "retrieval_ms": 1794.6,
+      "source": "evaluation/results/reranker/20261229-184924",
+      "end_to_end_evaluated": false,
+      "decision": "equivalent",
+      "reason": "highest P@5 and nDCG@5 but not significantly better than depth 15 and ~530 ms slower",
+      "guardrail_recall@3": "pass"
+    }
+  ]
+}

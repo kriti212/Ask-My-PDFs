@@ -1,0 +1,30 @@
+[client]
+toolbarMode = "viewer"      # hides the Deploy button; the menu still has Settings (light/dark)
+
+[theme]
+# Fonts installed with Windows, so nothing is downloaded; the last name is used where they are missing.
+font = "'Segoe UI', sans-serif"
+headingFont = "Bahnschrift, 'Segoe UI', sans-serif"
+baseRadius = "0.5rem"
+headingFontSizes = ["1.75rem", "1.35rem", "1.1rem"]
+headingFontWeights = [700, 650, 600]
+
+[theme.light]
+primaryColor = "#0b6b57"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#edf2f0"
+textColor = "#15211e"
+borderColor = "#cfd9d5"
+yellowBackgroundColor = "#ffe873"
+yellowTextColor = "#5c4a00"
+greenColor = "#0b6b57"
+
+[theme.dark]
+primaryColor = "#3fae90"
+backgroundColor = "#111816"
+secondaryBackgroundColor = "#1c2624"
+textColor = "#e7eeeb"
+borderColor = "#33413d"
+yellowBackgroundColor = "#665710"
+yellowTextColor = "#ffe873"
+greenColor = "#3fae90"

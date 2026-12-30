@@ -1,0 +1,141 @@
+{
+  "timestamp": "2026-12-29T13:10:12",
+  "selected": "C1",
+  "chunk_tokens": 350,
+  "overlap_tokens": 50,
+  "chunker": "strict (limit includes the section header)",
+  "best_by_score": "C1",
+  "equivalent_to_best": [
+    "C1",
+    "C2",
+    "C3",
+    "C4"
+  ],
+  "reason": "C1 is statistically equivalent to the best configuration, so the current size is kept.",
+  "scores": {
+    "C1": 0.9694,
+    "C2": 0.9676,
+    "C3": 0.9554,
+    "C4": 0.9616
+  },
+  "paired_tests_vs_best": {
+    "C1": {
+      "recall@3": {
+        "diff_vs_best": 0.0,
+        "wins": 0,
+        "losses": 0,
+        "ties": 64,
+        "p": 1.0
+      },
+      "mrr@10": {
+        "diff_vs_best": 0.0,
+        "wins": 0,
+        "losses": 0,
+        "ties": 64,
+        "p": 1.0
+      },
+      "ndcg@3": {
+        "diff_vs_best": 0.0,
+        "wins": 0,
+        "losses": 0,
+        "ties": 64,
+        "p": 1.0
+      }
+    },
+    "C2": {
+      "recall@3": {
+        "diff_vs_best": -0.0078,
+        "wins": 0,
+        "losses": 1,
+        "ties": 63,
+        "p": 1.0
+      },
+      "mrr@10": {
+        "diff_vs_best": 0.0026,
+        "wins": 2,
+        "losses": 2,
+        "ties": 60,
+        "p": 1.0
+      },
+      "ndcg@3": {
+        "diff_vs_best": -0.0002,
+        "wins": 7,
+        "losses": 6,
+        "ties": 51,
+        "p": 1.0
+      }
+    },
+    "C3": {
+      "recall@3": {
+        "diff_vs_best": 0.0,
+        "wins": 0,
+        "losses": 0,
+        "ties": 64,
+        "p": 1.0
+      },
+      "mrr@10": {
+        "diff_vs_best": -0.0391,
+        "wins": 0,
+        "losses": 5,
+        "ties": 59,
+        "p": 0.0625
+      },
+      "ndcg@3": {
+        "diff_vs_best": -0.0028,
+        "wins": 7,
+        "losses": 5,
+        "ties": 52,
+        "p": 0.7744
+      }
+    },
+    "C4": {
+      "recall@3": {
+        "diff_vs_best": 0.0,
+        "wins": 0,
+        "losses": 0,
+        "ties": 64,
+        "p": 1.0
+      },
+      "mrr@10": {
+        "diff_vs_best": -0.0234,
+        "wins": 0,
+        "losses": 3,
+        "ties": 61,
+        "p": 0.25
+      },
+      "ndcg@3": {
+        "diff_vs_best": 0.0002,
+        "wins": 7,
+        "losses": 5,
+        "ties": 52,
+        "p": 0.7744
+      }
+    }
+  },
+  "rule": "Rule fixed before running:\n1. Candidates: strict configurations (limit enforced), primary retriever.\n2. Best = highest mean of DECISION_METRICS.\n3. Equivalent to the best: on every decision metric, mean difference < MIN_DIFF or a paired\n   sign test p >= SIGNIFICANCE (a difference this dataset can't confirm).\n4. If the current size (C1, 350/50) is equivalent, keep it: changing needs evidence.\n   Otherwise pick the equivalent configuration that sends the fewest tokens to the LLM.",
+  "status": "evaluation recommendation only; config.py is unchanged",
+  "caveat": "Based on retrieval metrics only. Confirm with an end-to-end (RAGAS) evaluation before changing production; this also needs INDEX_VERSION to be increased.",
+  "extraction": {
+    "extraction": "cached",
+    "extraction_seconds": 41.0
+  },
+  "dataset_version": {
+    "file": "ground_truth.json",
+    "sha256": "ab612827f74d",
+    "records": 70,
+    "answerable": 64
+  },
+  "results": "evaluation\\results\\chunking\\20261229-124753",
+  "alternative": {
+    "config": "C2: 250 tokens, overlap 50",
+    "why": "Same retrieval quality as C1 (no difference the dataset can confirm), 23% fewer tokens sent to the LLM (556 vs 722) and 28% faster re-ranking (913 vs 1269 ms). Worth an end-to-end test: smaller chunks may cut off context an answer needs (Q035's two facts were split, so Recall@3 fell to 0.5 for it)."
+  },
+  "tradeoffs": [
+    "Larger chunks (500) did not help: Recall@3 stayed at 1.000, while rank-1 accuracy fell (P@1 0.969 -> 0.891 at 500/50); a broader neighbouring chunk out-ranked the exact one for 5 questions (Q018, Q029, Q036, Q043, Q044). They also send 30% more tokens to the LLM and re-rank 42% slower.",
+    "More overlap (500/100 vs 500/50) recovered part of that loss (P@1 0.922 vs 0.891), but did not reach 350/50.",
+    "Smaller chunks (250) keep quality and cost less, but split some multi-part passages.",
+    "Enforcing the token limit (C1 vs the deployed P1) changed no ranking metric beyond noise and removed 65 over-limit chunks.",
+    "All differences are 1-5 questions out of 64; none is statistically significant (sign test p >= 0.06)."
+  ],
+  "analysis_by": "Claude, after reviewing the results"
+}

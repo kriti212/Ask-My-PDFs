@@ -1,0 +1,111 @@
+{
+  "timestamp": "2026-12-29T13:36:12",
+  "selected": "hybrid",
+  "best_final_score": "hybrid",
+  "equivalent_final_stage": [
+    "bm25",
+    "dense",
+    "hybrid"
+  ],
+  "candidate_recall@20": {
+    "bm25": 1.0,
+    "dense": 0.9688,
+    "hybrid": 1.0
+  },
+  "final_latency_ms_mean": {
+    "bm25": 1369.4743,
+    "dense": 1125.0914,
+    "hybrid": 1282.0529
+  },
+  "final_scores": {
+    "bm25": 0.9628,
+    "dense": 0.9388,
+    "hybrid": 0.9671
+  },
+  "paired_tests_vs_best": {
+    "bm25": {
+      "recall@5": {
+        "diff_vs_best": -0.0078,
+        "wins": 0,
+        "losses": 1,
+        "ties": 63,
+        "p": 1.0
+      },
+      "mrr@5": {
+        "diff_vs_best": 0.0,
+        "wins": 0,
+        "losses": 0,
+        "ties": 64,
+        "p": 1.0
+      },
+      "ndcg@5": {
+        "diff_vs_best": -0.0052,
+        "wins": 1,
+        "losses": 3,
+        "ties": 60,
+        "p": 0.625
+      }
+    },
+    "dense": {
+      "recall@5": {
+        "diff_vs_best": -0.0312,
+        "wins": 0,
+        "losses": 2,
+        "ties": 62,
+        "p": 0.5
+      },
+      "mrr@5": {
+        "diff_vs_best": -0.0234,
+        "wins": 1,
+        "losses": 2,
+        "ties": 61,
+        "p": 1.0
+      },
+      "ndcg@5": {
+        "diff_vs_best": -0.0302,
+        "wins": 4,
+        "losses": 5,
+        "ties": 55,
+        "p": 1.0
+      }
+    },
+    "hybrid": {
+      "recall@5": {
+        "diff_vs_best": 0.0,
+        "wins": 0,
+        "losses": 0,
+        "ties": 64,
+        "p": 1.0
+      },
+      "mrr@5": {
+        "diff_vs_best": 0.0,
+        "wins": 0,
+        "losses": 0,
+        "ties": 64,
+        "p": 1.0
+      },
+      "ndcg@5": {
+        "diff_vs_best": 0.0,
+        "wins": 0,
+        "losses": 0,
+        "ties": 64,
+        "p": 1.0
+      }
+    }
+  },
+  "rule": "Rule fixed before running:\n1. Judge the final stage (after re-ranking), because the app always re-ranks.\n2. Best = highest mean of final recall@5, mrr@5, ndcg@5.\n3. Equivalent to the best: on each of those metrics, |difference| < MIN_DIFF or paired sign test\n   p >= SIGNIFICANCE.\n4. Among equivalent methods, prefer the one whose candidate stage has the highest recall@20\n   (what the re-ranker gets to see; protects against misses the dataset under-samples), unless\n   it is within MIN_DIFF of a faster method, then prefer the fastest.",
+  "status": "evaluation recommendation only; config.py is unchanged",
+  "results": "evaluation\\results\\retrieval_methods\\20261229-133612",
+  "selected_label": "R3 hybrid (RRF, k = 60)",
+  "query_types": [
+    "Paraphrased questions (low word overlap with the answer passage): dense ranks the answer first far more often than BM25 before re-ranking (MRR@5 0.98 vs 0.80).",
+    "Questions with paper codes, numbers or the passage's own wording (high overlap): BM25 is better than dense (MRR@5 0.94 vs 0.85 with codes/numbers; 0.89 vs 0.80 at high overlap).",
+    "Hybrid is never the worst and close to the best in every group (0.90-0.93), because RRF keeps whichever list ranked the answer high.",
+    "Multi-fact questions: dense misses facts (final R@5 0.93); BM25 and hybrid find all (1.00 hybrid).",
+    "After re-ranking most gaps close; what remains are chunks a first stage never retrieved: dense never finds Q020 (no international centres) or Q055 (Enrolment ID), BM25 drops the second fact of Q063 (fee for two papers)."
+  ],
+  "conclusion": "Hybrid is the only method that reaches every fact (candidate R@20 = 1.000 and final R@5 = 1.000) and has the best candidate ranking (MRR@5 0.918; better than BM25 on 14 questions, worse on 4, sign test p = 0.03, the only significant difference). After re-ranking, BM25 and hybrid are tied on 63-64 of 64 questions. Hybrid costs ~37 ms more per query (BGE query embedding) on a ~1.3 s re-ranking step. It is already what production runs, so no change is needed.",
+  "ablations": "The BGE query prefix helps slightly (final nDCG@5 0.889 vs 0.877 without it). RRF k between 10 and 100 makes no difference after re-ranking (all identical) and almost none before it.",
+  "latency_note": "Total latency differences between methods are within run-to-run noise: the four hybrid runs re-rank identical candidates yet took 1282-1431 ms. First-stage latency is the reliable comparison: BM25 1.4 ms, dense 37 ms, hybrid 39 ms.",
+  "analysis_by": "Claude, after reviewing the results"
+}

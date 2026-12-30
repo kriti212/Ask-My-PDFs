@@ -1,0 +1,10 @@
+.venv/
+index/
+__pycache__/
+eval_runs/
+
+.pytest_cache/
+.streamlit/secrets.toml
+library/
+backup_*/
+chatbot_first_run.pdf

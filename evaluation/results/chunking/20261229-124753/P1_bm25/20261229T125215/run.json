@@ -1,0 +1,194 @@
+{
+  "experiment_id": "P1_bm25",
+  "description": "production chunker as deployed (header not counted; reference only); retriever: bm25_rerank",
+  "timestamp": "2026-12-29T12:52:15",
+  "configuration": {
+    "chunking": {
+      "chunker": "production",
+      "chunk_tokens": 350,
+      "overlap_tokens": 50,
+      "token_counter": "BAAI/bge-small-en-v1.5 tokenizer",
+      "index_folder": "P1-production-350-50"
+    },
+    "retrieval": {
+      "variant": "bm25_rerank",
+      "first_stage": "BM25 only",
+      "search_k": 20,
+      "rerank_candidates": 15,
+      "reranker": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+      "llm_top_k": 3
+    },
+    "evaluation": {
+      "k_values": [
+        1,
+        3,
+        5,
+        10
+      ],
+      "relevance": {
+        "method": "span token coverage by shared n-grams",
+        "threshold": 0.5,
+        "ngram": 3,
+        "manual_labels": 0
+      }
+    }
+  },
+  "dataset_version": {
+    "file": "ground_truth.json",
+    "sha256": "ab612827f74d",
+    "records": 70,
+    "answerable": 64
+  },
+  "chunk_stats": {
+    "chunks": 539,
+    "prose_chunks": 314,
+    "table_row_chunks": 225,
+    "distinct_contexts": 350,
+    "search_text_tokens": {
+      "mean": 177.5,
+      "median": 142,
+      "min": 11,
+      "max": 381
+    },
+    "context_tokens": {
+      "mean": 259.4,
+      "median": 291.5,
+      "min": 11,
+      "max": 400
+    },
+    "context_chars": {
+      "mean": 1208.8,
+      "median": 1333.5,
+      "min": 43,
+      "max": 2047
+    },
+    "over_limit": {
+      "search_text": 53,
+      "context": 65,
+      "worst_excess_tokens": 50
+    },
+    "over_embedding_limit": 0,
+    "overlap": {
+      "prose_boundaries": 186,
+      "boundaries_with_overlap": 84,
+      "share_with_overlap": 0.452,
+      "mean_overlap_tokens_when_present": 29.4
+    }
+  },
+  "indexing": {
+    "chunking_seconds": 1.78,
+    "embedding_seconds": 58.1,
+    "faiss_seconds": 0.003,
+    "load_and_bm25_seconds": 0.06,
+    "total_seconds": 59.94
+  },
+  "summary": {
+    "metrics": {
+      "all answerable": {
+        "questions": 64,
+        "precision@1": 0.9688,
+        "recall@1": 0.9089,
+        "mrr@1": 0.9688,
+        "ndcg@1": 0.9688,
+        "precision@3": 0.5573,
+        "recall@3": 0.9922,
+        "mrr@3": 0.9818,
+        "ndcg@3": 0.9191,
+        "precision@5": 0.3781,
+        "recall@5": 0.9922,
+        "mrr@5": 0.9818,
+        "ndcg@5": 0.9086,
+        "precision@10": 0.2094,
+        "recall@10": 0.9922,
+        "mrr@10": 0.9818,
+        "ndcg@10": 0.9066
+      },
+      "single-fact (1 group)": {
+        "questions": 35,
+        "precision@1": 0.9429,
+        "recall@1": 0.9429,
+        "mrr@1": 0.9429,
+        "ndcg@1": 0.9429,
+        "precision@3": 0.5143,
+        "recall@3": 1.0,
+        "mrr@3": 0.9667,
+        "ndcg@3": 0.9186,
+        "precision@5": 0.3543,
+        "recall@5": 1.0,
+        "mrr@5": 0.9667,
+        "ndcg@5": 0.9185,
+        "precision@10": 0.1943,
+        "recall@10": 1.0,
+        "mrr@10": 0.9667,
+        "ndcg@10": 0.9116
+      },
+      "multi-fact (2+ groups)": {
+        "questions": 29,
+        "precision@1": 1.0,
+        "recall@1": 0.8678,
+        "mrr@1": 1.0,
+        "ndcg@1": 1.0,
+        "precision@3": 0.6092,
+        "recall@3": 0.9828,
+        "mrr@3": 1.0,
+        "ndcg@3": 0.9196,
+        "precision@5": 0.4069,
+        "recall@5": 0.9828,
+        "mrr@5": 1.0,
+        "ndcg@5": 0.8967,
+        "precision@10": 0.2276,
+        "recall@10": 0.9828,
+        "mrr@10": 1.0,
+        "ndcg@10": 0.9006
+      }
+    },
+    "counts": {
+      "questions": 70,
+      "answerable": 64,
+      "unanswerable": 6,
+      "mean_retrieved": 9.7286,
+      "mean_relevant_retrieved@1": 0.9688,
+      "mean_relevant_retrieved@3": 1.6719,
+      "mean_relevant_retrieved@5": 1.8906,
+      "mean_relevant_retrieved@10": 2.0938,
+      "mean_relevant_in_index": 2.5781,
+      "answerable_with_no_relevant_chunk": [],
+      "answerable_with_unreachable_groups": [],
+      "questions_retrieving_fewer_than_k": [
+        "Q013",
+        "Q018",
+        "Q034",
+        "Q047",
+        "Q058",
+        "Q060",
+        "Q069"
+      ]
+    },
+    "latency_ms": {
+      "search": {
+        "mean": 1.2,
+        "median": 1.1,
+        "p95": 2.0,
+        "max": 2.4
+      },
+      "rerank": {
+        "mean": 1315.7,
+        "median": 1334.0,
+        "p95": 1484.7,
+        "max": 1588.1
+      },
+      "total": {
+        "mean": 1316.9,
+        "median": 1335.0,
+        "p95": 1485.8,
+        "max": 1589.3
+      }
+    },
+    "unanswerable": {
+      "note": "Retrieval always returns chunks; no score threshold rejects unanswerable questions.",
+      "mean_top_rerank_score": 0.7955,
+      "mean_top_rerank_score_answerable": 5.2011
+    },
+    "mean_llm_context_tokens": 764.5
+  }
+}

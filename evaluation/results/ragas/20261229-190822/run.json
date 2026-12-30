@@ -1,0 +1,104 @@
+{
+  "created": "2026-12-29T19:08:22",
+  "dataset": {
+    "file": "ground_truth.json",
+    "sha256": "ab612827f74d",
+    "records": 70,
+    "answerable": 64
+  },
+  "questions": [
+    "Q001",
+    "Q007",
+    "Q016",
+    "Q032",
+    "Q052",
+    "Q053",
+    "Q057",
+    "Q058",
+    "Q063",
+    "Q064",
+    "Q065",
+    "Q066",
+    "Q047",
+    "Q049",
+    "Q069",
+    "Q070"
+  ],
+  "question_types": {
+    "Q001": "factual",
+    "Q007": "factual",
+    "Q016": "factual",
+    "Q032": "factual",
+    "Q052": "conceptual",
+    "Q053": "conceptual",
+    "Q057": "conceptual",
+    "Q058": "conceptual",
+    "Q063": "multi_hop",
+    "Q064": "multi_hop",
+    "Q065": "multi_hop",
+    "Q066": "multi_hop",
+    "Q047": "unanswerable",
+    "Q049": "unanswerable",
+    "Q069": "unanswerable",
+    "Q070": "unanswerable"
+  },
+  "pipeline": {
+    "retriever": "retriever.Retriever.search (production, unchanged)",
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "reranker": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "search_k": 20,
+    "rerank_k": 15,
+    "top_k": 3,
+    "chunk_tokens": 350,
+    "overlap_tokens": 50,
+    "index_version": 2
+  },
+  "generator": {
+    "model": "gemma4:e2b",
+    "server": "local Ollama",
+    "temperature": 0.1,
+    "num_ctx": 8096,
+    "max_tokens": 800,
+    "seed": 42,
+    "think": false,
+    "timeout_s": 240,
+    "attempts": 2,
+    "prompt": "generator.SYSTEM (production)"
+  },
+  "judge": {
+    "model": "gemma4:e2b",
+    "url": "http://localhost:11434/v1",
+    "temperature": 0,
+    "reasoning_effort": "none",
+    "seed": 42,
+    "request_timeout_s": 300,
+    "retries": 1,
+    "metric_timeout_s": 900,
+    "concurrency": 1
+  },
+  "evaluator_embeddings": {
+    "model": "BAAI/bge-small-en-v1.5",
+    "provider": "ragas HuggingFaceEmbeddings, local sentence-transformers, CPU",
+    "hf_hub_offline": "1"
+  },
+  "ragas_version": "0.4.4",
+  "metrics": [
+    "faithfulness",
+    "answer_relevancy",
+    "answer_correctness",
+    "context_precision",
+    "context_recall"
+  ],
+  "unanswerable_metrics": [
+    "faithfulness",
+    "answer_relevancy",
+    "answer_correctness"
+  ],
+  "span_match": {
+    "method": "span token coverage by shared n-grams",
+    "threshold": 0.5,
+    "ngram": 3,
+    "manual_labels": 0
+  },
+  "same_model_generates_and_judges": true
+}

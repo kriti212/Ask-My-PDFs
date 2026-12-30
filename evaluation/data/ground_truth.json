@@ -1,0 +1,1561 @@
+[
+ {
+  "question_id": "Q001",
+  "question": "What is the application fee for a female candidate for one paper in the regular period?",
+  "reference_answer": "The application fee for a female candidate is ₹1000 per paper during the regular period.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   2,
+   18
+  ],
+  "relevant_spans": [
+   "Gender / Category: Female/SC/ST/PwD@ | Regular period: ₹ 1000/- | Extended period: ₹ 1500/-",
+   "Category: Female/SC/ST/PwD* candidates | Regular Period** (Sep 2 – Oct 5, 2026): ₹ 1000 | Extended Period** (Oct 6 – Oct 12, 2026): ₹ 1500 | Special window (10:30AM Oct 15, 2026 -10:29AM Oct 16, 2026 ): ₹ 1500"
+  ],
+  "evidence_groups": [
+   [
+    0,
+    1
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q002",
+  "question": "What is the last date to apply without a late fee?",
+  "reference_answer": "The last date to apply without a late fee is Monday, October 5, 2026, when the regular application period closes.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   2,
+   6,
+   7
+  ],
+  "relevant_spans": [
+   "Regular Period - Application Portal closing: Monday, October 5, 2026",
+   "Regular Period: Portal closing; October 5, 2026",
+   "GATE Online Application Processing System (regular) closes: October 5, 2026"
+  ],
+  "evidence_groups": [
+   [
+    0,
+    1,
+    2
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q003",
+  "question": "Which institute is organizing GATE 2027?",
+  "reference_answer": "GATE 2027 is being organized by the Indian Institute of Technology Madras (IIT Madras), which is the Organizing Institute.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   6,
+   9,
+   11
+  ],
+  "relevant_spans": [
+   "Indian Institute of Technology Madras (IITM) is the Organizing Institute (OI) for GATE 2027.",
+   "The Organizing Institute for GATE 2027 is Indian Institute of Technology Madras (IITM).",
+   "IIT Madras is the organizing institute for GATE 2027.",
+   "Zonal Institutes: IIT Madras Chennai - 600 036; Email: helpdesk@gate.iitm.ac.in; Phone number: 044-22578200 OI for GATE 2027"
+  ],
+  "evidence_groups": [
+   [
+    0,
+    1,
+    2,
+    3
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q004",
+  "question": "On which date will candidates be notified of their exam city?",
+  "reference_answer": "Candidates will be notified of their exam city on January 04, 2027.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   7
+  ],
+  "relevant_spans": [
+   "Notification of Exam cities to the Candidates: January 04, 2027"
+  ],
+  "evidence_groups": [
+   [
+    0
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q005",
+  "question": "What are the timings of the two exam sessions?",
+  "reference_answer": "The forenoon session is held from 9:30 AM to 12:30 PM, and the afternoon session is held from 2:30 PM to 5:30 PM.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   7
+  ],
+  "relevant_spans": [
+   "Forenoon: 9:30 AM to 12:30 PM",
+   "Afternoon: 2:30 PM to 5:30 PM"
+  ],
+  "evidence_groups": [
+   [
+    0
+   ],
+   [
+    1
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q006",
+  "question": "What is the last date to rectify defects in my application?",
+  "reference_answer": "The last date to rectify scrutiny defects in the GATE 2027 application is 31st October 2026.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   7
+  ],
+  "relevant_spans": [
+   "Closing Date of GATE 2027 Application rectification (Scrutiny Defects): 31st October 2026"
+  ],
+  "evidence_groups": [
+   [
+    0
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q007",
+  "question": "How much is deducted for a wrong answer to a 2-mark MCQ?",
+  "reference_answer": "For a wrong answer to a 2-mark MCQ, 2/3 of a mark is deducted.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   8,
+   26
+  ],
+  "relevant_spans": [
+   "Likewise, for a 2-mark MCQ, 2/3 will be deducted for a wrong answer.",
+   "Likewise, for 2-mark MCQ, 2/3 of a mark will be deducted for a wrong answer."
+  ],
+  "evidence_groups": [
+   [
+    0,
+    1
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q008",
+  "question": "Is there negative marking or partial marking in MSQ questions?",
+  "reference_answer": "No, there is no negative marking for a wrong answer to an MSQ, and there is also no partial marking.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   8,
+   27
+  ],
+  "relevant_spans": [
+   "There is no negative marking for wrong answers to MSQ and NAT questions.",
+   "There is no partial marking for any question.",
+   "Note: There is NO negative marking for a wrong answer in MSQ. However, there is NO partial mark for choosing partially correct combinations of choices or any single wrong choice."
+  ],
+  "evidence_groups": [
+   [
+    0,
+    2
+   ],
+   [
+    1
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q009",
+  "question": "How long is the GATE 2027 score valid?",
+  "reference_answer": "The GATE 2027 score remains valid for three years from the date of announcement of the results.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   7,
+   9,
+   32
+  ],
+  "relevant_spans": [
+   "GATE 2027 score will remain valid for THREE years from the date of announcement of results.",
+   "GATE 2027 score will be valid for THREE YEARS from the date of announcement of results.",
+   "GATE 2027 scorecard is valid for THREE years from the date of announcement of the results. No information on GATE 2027 score will be available after this period."
+  ],
+  "evidence_groups": [
+   [
+    0,
+    1,
+    2
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q010",
+  "question": "Which zonal institute does the exam city Bilaspur come under?",
+  "reference_answer": "Two cities are named Bilaspur: Bilaspur in Chhattisgarh comes under IIT Kharagpur, and Bilaspur in Himachal Pradesh comes under IIT Roorkee.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   11
+  ],
+  "relevant_spans": [
+   "Zonal Institutes: IIT Kharagpur | Tentative List of Examination Cities: Chhattisgarh: Bhilai-Durg, Bilaspur, Raipur",
+   "Zonal Institutes: IIT Roorkee | Tentative List of Examination Cities: Himachal Pradesh: Bilaspur, Hamirpur, Kangra, Kullu, Mandi, Palampur, Shimla-Solan, Una"
+  ],
+  "evidence_groups": [
+   [
+    0
+   ],
+   [
+    1
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q011",
+  "question": "What is the email address of the IIT Kanpur GATE office?",
+  "reference_answer": "The email address of the IIT Kanpur GATE office is gate@iitk.ac.in.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   11
+  ],
+  "relevant_spans": [
+   "Zonal Institutes: IIT Kanpur Kanpur - 208016; Email: gate@iitk.ac.in; Phone numbers: 0512-2596962 0512-2596963"
+  ],
+  "evidence_groups": [
+   [
+    0
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q012",
+  "question": "What minimum weightage do MoE guidelines give to GATE performance in postgraduate admission?",
+  "reference_answer": "The MoE guidelines prescribe a minimum of 70% weightage to the candidate's performance in GATE for postgraduate admission.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   12
+  ],
+  "relevant_spans": [
+   "The MoE guidelines prescribe a minimum of 70% weightage to the performance in GATE and the remaining for the candidate’s performance in the test/interview and/or academic record."
+  ],
+  "evidence_groups": [
+   [
+    0
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q013",
+  "question": "Is a student in the third year of a B.Tech. programme eligible to appear for GATE 2027?",
+  "reference_answer": "Yes, a student in the third year of a B.Tech. programme is eligible to appear for GATE 2027, as candidates in the third or higher year of an undergraduate degree can apply.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   6,
+   13,
+   14
+  ],
+  "relevant_spans": [
+   "A candidate who is currently studying in the 3rd or higher years of any undergraduate degree program",
+   "A candidate who is currently studying in the third or higher years of any undergraduate degree program",
+   "Description of Eligible Candidates: Currently in the third year or higher or already completed"
+  ],
+  "evidence_groups": [
+   [
+    0,
+    1,
+    2
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q014",
+  "question": "Is there an age limit for appearing in GATE 2027?",
+  "reference_answer": "No, there is no age limit to appear for GATE 2027.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   6
+  ],
+  "relevant_spans": [
+   "There is NO age limit to appear for GATE 2027."
+  ],
+  "evidence_groups": [
+   [
+    0
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q015",
+  "question": "How many exam city choices can a candidate give, and can they be from different zones?",
+  "reference_answer": "A candidate can choose three exam cities, and all three must be from the same GATE 2027 zone, not from different zones.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   15
+  ],
+  "relevant_spans": [
+   "A candidate can choose three cities from the list given in Table 1, with the three choices chosen from the same GATE 2027 zone."
+  ],
+  "evidence_groups": [
+   [
+    0
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q016",
+  "question": "What is the paper code for Food Technology in GATE 2027?",
+  "reference_answer": "The paper code for Food Technology is XE6 as a section of Engineering Sciences (XE) and XL5 as a section of Life Sciences (XL).",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   16
+  ],
+  "relevant_spans": [
+   "Any TWO optional sections (2 × 35 = 70 marks) - XE Paper Sections: Food Technology | GATE 2026 Code: XE-G | GATE 2027 Code: XE6",
+   "Any TWO optional sections (2 × 30 = 60 marks) - XL Paper Sections: Food Technology | GATE 2026 Code: XL-U | GATE 2027 Code: XL5"
+  ],
+  "evidence_groups": [
+   [
+    0
+   ],
+   [
+    1
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q017",
+  "question": "Can I still appear for Textile Engineering and Fibre Science as a separate TF paper?",
+  "reference_answer": "No, from GATE 2027 Textile Engineering and Fibre Science is no longer a separate TF paper; it is a section of the XE paper with the code XE9.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   6,
+   9,
+   16
+  ],
+  "relevant_spans": [
+   "Candidates must note that Textile Engineering & Fibre Science (TF) paper will be a part of XE sectional paper (i.e., XE9: Textile Engineering & Fibre Science) from GATE 2027.",
+   "Textile Engineering and Fibre Science (TF) paper will be a part of XE sectional paper (XE9: Textile Engineering and Fibre Science).",
+   "XE Paper Sections: Textile Engineering and Fibre Science | GATE 2026 Code: TF | GATE 2027 Code: XE9"
+  ],
+  "evidence_groups": [
+   [
+    0,
+    1,
+    2
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q018",
+  "question": "If DA is my primary paper, which papers can I choose as the second paper?",
+  "reference_answer": "If DA is your primary paper, you can choose CS, EC, EE, MA, ME, PH, RA, ST or XE as the second paper.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   17
+  ],
+  "relevant_spans": [
+   "Code of the Primary Paper: DA | Codes of Papers Allowed as the Secondary Paper: CS, EC, EE, MA, ME, PH, RA, ST, XE"
+  ],
+  "evidence_groups": [
+   [
+    0
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q019",
+  "question": "What is the application fee for a general category male candidate during the extended period?",
+  "reference_answer": "The application fee for a general category male candidate during the extended period is ₹2500 per paper.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   2,
+   18
+  ],
+  "relevant_spans": [
+   "Gender / Category: Other candidates | Regular period: ₹ 2000/- | Extended period: ₹ 2500/-",
+   "Category: All other candidates including foreign nationals | Regular Period** (Sep 2 – Oct 5, 2026): ₹ 2000 | Extended Period** (Oct 6 – Oct 12, 2026): ₹ 2500 | Special window (10:30AM Oct 15, 2026 -10:29AM Oct 16, 2026 ): ₹ 2500"
+  ],
+  "evidence_groups": [
+   [
+    0,
+    1
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q020",
+  "question": "Are there any international exam centres for GATE 2027?",
+  "reference_answer": "No, there are no international exam centres for GATE 2027, so candidates from abroad have to travel to India to appear for the test.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   17,
+   18
+  ],
+  "relevant_spans": [
+   "There are no international centres for GATE 2027.",
+   "Foreign nationals or Indian nationals desirous of appearing for the exam will have to travel to India to appear for the test."
+  ],
+  "evidence_groups": [
+   [
+    0
+   ],
+   [
+    1
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q021",
+  "question": "Will the admit card be sent to me by post?",
+  "reference_answer": "No, the admit card will not be sent by post or email; candidates have to download it from the GOAPS portal and bring a printed copy to the exam.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   13,
+   25
+  ],
+  "relevant_spans": [
+   "Printed copies of the Admit Cards will not be posted to the candidates.",
+   "Admit Cards will NOT be sent by post or email.",
+   "Admit Cards for GATE 2027 would be available for download on the GOAPS Portal.",
+   "Candidates must bring a printed copy (preferably in color) of the Admit Card on A4 paper to the examination"
+  ],
+  "evidence_groups": [
+   [
+    0,
+    1
+   ],
+   [
+    2
+   ],
+   [
+    3
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q022",
+  "question": "Where should I contact if I have a query related to the test?",
+  "reference_answer": "First check the FAQs on the GATE 2027 website, and if your query is still not resolved, contact the coordinating GATE office of your zone, whose contact details are given in Table 1.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   25
+  ],
+  "relevant_spans": [
+   "Candidates are encouraged to look up the frequently asked questions (FAQs) on the website.",
+   "If a query is not resolved even after going through the FAQs, they may contact the coordinating GATE office.",
+   "The zonal GATE office contact details are available in Table 1."
+  ],
+  "evidence_groups": [
+   [
+    0
+   ],
+   [
+    1
+   ],
+   [
+    2
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q023",
+  "question": "Can I carry my own scientific calculator into the exam hall?",
+  "reference_answer": "No, you cannot carry your own calculator, as physical calculators are strictly prohibited; only the on-screen virtual scientific calculator can be used.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   6,
+   26,
+   38
+  ],
+  "relevant_spans": [
+   "The candidates must use only the on-screen virtual calculator provided for their calculations.",
+   "A virtual scientific calculator will be available on the computer screen.",
+   "Carrying mobile phones (even in the switched-off mode), watches of any form and calculators inside the examination hall is strictly PROHIBITED."
+  ],
+  "evidence_groups": [
+   [
+    0,
+    1
+   ],
+   [
+    2
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q024",
+  "question": "How many General Aptitude questions are there and how many marks do they carry?",
+  "reference_answer": "The General Aptitude section has 10 questions carrying 15 marks in total: five questions of 1 mark each and five questions of 2 marks each.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   27,
+   28
+  ],
+  "relevant_spans": [
+   "Every test paper has 65 questions carrying a total of 100 marks, out of which 10 questions carrying a total of 15 marks will be on General Aptitude (GA), which is intended to test typically language and analytical skills.",
+   "The GA section includes 5 questions carrying 1 mark each and 5 questions carrying 2 marks each."
+  ],
+  "evidence_groups": [
+   [
+    0
+   ],
+   [
+    1
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q025",
+  "question": "When must a candidate choose between Geology and Geophysics in the GG paper?",
+  "reference_answer": "The choice between Geology and Geophysics must be made while filling the online application form, and it cannot be made in the examination hall.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   28,
+   30
+  ],
+  "relevant_spans": [
+   "The choice of Part B1 or Part B2 must be made at the time of filling the online application form and CANNOT be made in the examination hall.",
+   "Paper Code: GG: Part A is Common. Part B1 or B2 must be chosen at the time of application. B1 - Geology B2 - Geophysics | General Aptitude (GA) Marks: 15 | Subject Common Section: 25 | Subject Section(s): 60 | Total Marks: 100"
+  ],
+  "evidence_groups": [
+   [
+    0,
+    1
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q026",
+  "question": "What are the qualifying marks for SC/ST/PwD candidates relative to the general category?",
+  "reference_answer": "The qualifying marks for SC/ST/PwD candidates are two-thirds (2/3) of the qualifying marks for the general category.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   32
+  ],
+  "relevant_spans": [
+   "Qualifying marks for SC/ST/PwD categories = (2/3) × Qualifying marks for GENERAL category"
+  ],
+  "evidence_groups": [
+   [
+    0
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q027",
+  "question": "Which topics are covered under Farm Power's Sources of Power in the AG syllabus?",
+  "reference_answer": "The sources of power on the farm are human, animal, mechanical, electrical, wind, solar and biomass, along with bio-fuels and their use in farm mechanization.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   43
+  ],
+  "relevant_spans": [
+   "Section 3: Farm Power Sources of Power: Sources of power on the farm — human, animal, mechanical, electrical, wind, solar and biomass; bio-fuels and their use in farm mechanization."
+  ],
+  "evidence_groups": [
+   [
+    0
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q028",
+  "question": "What topics are included in Climatology and Environmentally Responsive Design in the AR syllabus?",
+  "reference_answer": "It covers climatic factors, solar architecture, thermal comfort, passive design, building energy audit and performance simulation, renewable energy, building rating systems, kinetic architecture and sustainable building technologies.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   46
+  ],
+  "relevant_spans": [
+   "Section B1.2 Climatology and Environmentally Responsive Design Climatic factors and classification; Solar architecture; Micro and macro climatic considerations in design; Thermal comfort in built environments; Passive design principles and concepts; Building energy audit and management;",
+   "Building energy performance simulation and evaluation; Alternate and renewable sources of energy for buildings; Building Performance Rating systems; Kinetic architecture; Sustainable building"
+  ],
+  "evidence_groups": [
+   [
+    0
+   ],
+   [
+    1
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q029",
+  "question": "Which network theorems are listed under Electrical Circuits in the Biomedical Engineering syllabus?",
+  "reference_answer": "The network theorems listed under Electrical Circuits are superposition, Thevenin, Norton, maximum power transfer and reciprocity.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   49
+  ],
+  "relevant_spans": [
+   "Kirchoff’s laws, superposition, Thevenin, Norton, maximum power transfer and reciprocity theorems;"
+  ],
+  "evidence_groups": [
+   [
+    0
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q030",
+  "question": "Which types of enzyme inhibition are in the Biotechnology syllabus?",
+  "reference_answer": "The Biotechnology syllabus includes competitive, non-competitive and uncompetitive enzyme inhibition.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   51
+  ],
+  "relevant_spans": [
+   "Enzyme inhibition - competitive, non- competitive and uncompetitive inhibition."
+  ],
+  "evidence_groups": [
+   [
+    0
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q031",
+  "question": "Is Principal Component Analysis part of the Chemical Engineering syllabus?",
+  "reference_answer": "Yes, Principal Component Analysis is part of the Chemical Engineering syllabus, under Fundamentals of AI/ML in the Engineering Mathematics section.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   56
+  ],
+  "relevant_spans": [
+   "Fundamentals of AI/ML: Linear Regression; Principal Component Analysis (PCA)."
+  ],
+  "evidence_groups": [
+   [
+    0
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q032",
+  "question": "What topics are covered in Compiler Design in the CS syllabus?",
+  "reference_answer": "Compiler Design covers lexical analysis, parsing, syntax-directed translation, runtime environments, intermediate code generation, local optimisation and data flow analyses such as constant propagation, liveness analysis and common subexpression elimination.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   58
+  ],
+  "relevant_spans": [
+   "Section 7: Compiler Design Lexical analysis, parsing, syntax-directed translation. Runtime environments. Intermediate code generation. Local optimisation, Data flow analyses: constant propagation, liveness analysis, common sub expression elimination."
+  ],
+  "evidence_groups": [
+   [
+    0
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q033",
+  "question": "Which unsupervised learning methods are in the DA syllabus?",
+  "reference_answer": "The unsupervised learning topics are clustering algorithms (k-means/k-medoid and hierarchical clustering with single or multiple linkage), dimensionality reduction and principal component analysis.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   63
+  ],
+  "relevant_spans": [
+   "Unsupervised Learning: clustering algorithms, k-means/k-medoid, hierarchical clustering, top-down, bottom-up: single-linkage, multiple-linkage, dimensionality reduction, principal component analysis."
+  ],
+  "evidence_groups": [
+   [
+    0
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q034",
+  "question": "What are the four sections of the General Aptitude syllabus?",
+  "reference_answer": "The four sections of the General Aptitude syllabus are Verbal Aptitude, Quantitative Aptitude, Analytical Aptitude and Spatial Aptitude.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   73
+  ],
+  "relevant_spans": [
+   "Section 1: Verbal Aptitude",
+   "Section 2: Quantitative Aptitude",
+   "Section 3: Analytical Aptitude",
+   "Section 4: Spatial Aptitude"
+  ],
+  "evidence_groups": [
+   [
+    0
+   ],
+   [
+    1
+   ],
+   [
+    2
+   ],
+   [
+    3
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q035",
+  "question": "Which orthonormalization process and which uniform convergence theorem are named in the Mathematics (MA) syllabus?",
+  "reference_answer": "The Mathematics syllabus names the Gram-Schmidt orthonormalization process and, for uniform convergence, the Ascoli-Arzela theorem.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   82
+  ],
+  "relevant_spans": [
+   "Gram-Schmidt orthonormalization process",
+   "Sequences and series of functions, uniform convergence, Ascoli-Arzela theorem;"
+  ],
+  "evidence_groups": [
+   [
+    0
+   ],
+   [
+    1
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q036",
+  "question": "Which electrochemistry topics are in the Metallurgical Engineering thermodynamics syllabus?",
+  "reference_answer": "The electrochemistry topics are single electrode potential, electrochemical cells, the Nernst equation and potential-pH diagrams.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   89
+  ],
+  "relevant_spans": [
+   "Electrochemistry: Single electrode potential; electrochemical cells; Nernst equation; potential-pH diagrams."
+  ],
+  "evidence_groups": [
+   [
+    0
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q037",
+  "question": "What does the Classical Mechanics section of the Physics syllabus say about the special theory of relativity?",
+  "reference_answer": "Under the special theory of relativity, the syllabus covers Lorentz transformations, relativistic kinematics and mass-energy equivalence.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   97
+  ],
+  "relevant_spans": [
+   "Special theory of relativity: Lorentz transformations, relativistic kinematics, mass-energy equivalence."
+  ],
+  "evidence_groups": [
+   [
+    0
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q038",
+  "question": "Which molecular weight averages are to be determined in XE5 Polymer Characterization?",
+  "reference_answer": "The molecular weight averages to be determined are the number average, weight average, viscosity average and Z-average molecular weights.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   113
+  ],
+  "relevant_spans": [
+   "Determination of number average, weight average, viscosity average and Z-average molecular weights;"
+  ],
+  "evidence_groups": [
+   [
+    0
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q039",
+  "question": "Which special correlation methods are in the XH Psychology syllabus?",
+  "reference_answer": "The special correlation methods in the XH Psychology syllabus are biserial, point biserial, tetrachoric and phi coefficient.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   130
+  ],
+  "relevant_spans": [
+   "Special Correlation Methods: Biserial, Point biserial, tetrachoric, phi coefficient."
+  ],
+  "evidence_groups": [
+   [
+    0
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q040",
+  "question": "Which plant families are named under Plant Systematics in the XL Botany syllabus?",
+  "reference_answer": "The plant families named are Apiaceae, Apocynaceae, Asteraceae, Lamiaceae, Myrtaceae, Solanaceae, Verbenaceae, Poaceae and Orchidaceae.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   137
+  ],
+  "relevant_spans": [
+   "Major families such as Apiaceae, Apocynaceae, Asteraceae, Lamiaceae, Myrtaceae, Solanaceae, Verbenaceae, Poaceae and Orchidaceae;"
+  ],
+  "evidence_groups": [
+   [
+    0
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q041",
+  "question": "Which of Coulomb's law, Faraday's law and Biot-Savart's law are in the EE syllabus, and under which section?",
+  "reference_answer": "All three laws (Coulomb's, Faraday's and Biot-Savart's) are in the EE syllabus under Section 3: Electromagnetic Fields.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   66
+  ],
+  "relevant_spans": [
+   "Section 3: Electromagnetic Fields Coulomb's Law",
+   "Biot-Savart's law, Ampere's law, Curl, Faraday's law"
+  ],
+  "evidence_groups": [
+   [
+    0
+   ],
+   [
+    1
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q042",
+  "question": "Which types of natural selection are given as examples in the Ecology and Evolution syllabus?",
+  "reference_answer": "The examples of types of natural selection given in the syllabus are stabilizing, directional and disruptive selection.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   71
+  ],
+  "relevant_spans": [
+   "Natural selection; Fitness and adaptation; Types of selection (e.g. stabilizing, directional, disruptive)."
+  ],
+  "evidence_groups": [
+   [
+    0
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q043",
+  "question": "Which geodesy topics are in the Geophysics part of the GG syllabus?",
+  "reference_answer": "The geodesy topics are the gravitational field of the Earth, Clairaut's theorem, size and shape of the Earth, geoid, ellipsoid, geodetic reference systems, datum and GPS.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   77
+  ],
+  "relevant_spans": [
+   "Geodesy: Gravitational Field of the Earth; Clairaut's theorem, size and shape of Earth; Geoid; Ellipsoid; Geodetic Reference Systems; Datum; GPS."
+  ],
+  "evidence_groups": [
+   [
+    0
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q044",
+  "question": "Which topics does the Petroleum Exploration section of the PE syllabus cover?",
+  "reference_answer": "The section covers the classification and description of common rocks, the origin, migration and accumulation of petroleum, exploration methods, and petroleum resource classification and evaluation.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   95
+  ],
+  "relevant_spans": [
+   "Section 2: Petroleum Exploration Classification and description of some common rocks with special reference to clastic and non-clastic reservoir rocks; Origin, migration and accumulation of petroleum; Petroleum exploration methods; Petroleum resource classification and evaluation."
+  ],
+  "evidence_groups": [
+   [
+    0
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q045",
+  "question": "Is Control Systems part of the Electrical or the Mechanical part of the Robotics and Automation paper?",
+  "reference_answer": "Control Systems is part of the Electrical Engineering part (Part B1) of the Robotics and Automation paper, listed as Section B1.3.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   103
+  ],
+  "relevant_spans": [
+   "Part B1: Electrical Engineering",
+   "Section B1.3 Control Systems"
+  ],
+  "evidence_groups": [
+   [
+    0
+   ],
+   [
+    1
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q046",
+  "question": "Which spinning processes for preparing fibres from dope are listed in the XE9 Textile Fibres syllabus?",
+  "reference_answer": "The spinning processes listed are wet spinning, dry spinning, dry-jet-wet spinning and gel spinning.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   119
+  ],
+  "relevant_spans": [
+   "Principles of wet spinning, dry spinning, dry-jet-wet spinning and gel spinning;"
+  ],
+  "evidence_groups": [
+   [
+    0
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q047",
+  "question": "What is the exam date for IIT JAM?",
+  "reference_answer": "I couldn't find that in the brochure.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [],
+  "relevant_spans": [],
+  "evidence_groups": [],
+  "answerable": false
+ },
+ {
+  "question_id": "Q048",
+  "question": "What is the hostel fee at IIT Madras?",
+  "reference_answer": "I couldn't find that in the brochure.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [],
+  "relevant_spans": [],
+  "evidence_groups": [],
+  "answerable": false
+ },
+ {
+  "question_id": "Q049",
+  "question": "How much is the monthly M.Tech. scholarship for GATE-qualified students?",
+  "reference_answer": "I couldn't find that in the brochure.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [],
+  "relevant_spans": [],
+  "evidence_groups": [],
+  "answerable": false
+ },
+ {
+  "question_id": "Q050",
+  "question": "What was the GATE 2026 qualifying cutoff for Computer Science?",
+  "reference_answer": "I couldn't find that in the brochure.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [],
+  "relevant_spans": [],
+  "evidence_groups": [],
+  "answerable": false
+ },
+ {
+  "question_id": "Q051",
+  "question": "What does PwD mean in the GATE 2027 brochure, and which PwD candidates get the fee concession?",
+  "reference_answer": "PwD means Persons with Benchmark Disability. Only candidates with a benchmark disability of 40% or higher are eligible for the application fee concession.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   2,
+   18
+  ],
+  "relevant_spans": [
+   "@PwD is Persons with Benchmark Disability.",
+   "Only those candidates with benchmark disability (40% and higher) are eligible for fee concession."
+  ],
+  "evidence_groups": [
+   [
+    0
+   ],
+   [
+    1
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q052",
+  "question": "What is a Multiple Select Question (MSQ) in GATE 2027?",
+  "reference_answer": "An MSQ is a question with four choices, of which one or more than one choice is correct. It carries 1 or 2 marks.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   27
+  ],
+  "relevant_spans": [
+   "Multiple Select Question (MSQ) carries 1 or 2 marks each. Each MSQ will have choice of four answers, out of which ONE or MORE than ONE choice(s) is/are correct."
+  ],
+  "evidence_groups": [
+   [
+    0
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q053",
+  "question": "What is a Numerical Answer Type (NAT) question?",
+  "reference_answer": "In a NAT question no choices are shown; the answer is a signed real number that the candidate enters with the virtual numeric keypad on the screen (the computer keyboard is disabled).",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   27
+  ],
+  "relevant_spans": [
+   "For NAT questions, the answer is a signed real number, which must be entered by the candidate using the virtual numeric keypad on the monitor (keyboard of the computer will be disabled). No choices will be shown for these types of questions."
+  ],
+  "evidence_groups": [
+   [
+    0
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q054",
+  "question": "What is the Organizing Institute (OI) of GATE?",
+  "reference_answer": "The Organizing Institute is the coordinating institute designated to be responsible for the end-to-end process of GATE and for coordinating the other coordinating institutes. For GATE 2027 it is IIT Madras.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   9
+  ],
+  "relevant_spans": [
+   "One of the coordinating institutes is designated as the Organizing Institute (OI) and it is responsible for the end-to-end process, as well as the overall coordination amongst the other coordinating institutes for conducting the GATE examination.",
+   "The Organizing Institute for GATE 2027 is Indian Institute of Technology Madras (IITM)."
+  ],
+  "evidence_groups": [
+   [
+    0
+   ],
+   [
+    1
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q055",
+  "question": "What is the Enrolment ID in GATE 2027?",
+  "reference_answer": "The Enrolment ID is a unique ID given to each registered candidate and sent by email on registration. It is needed as a reference in all later communication about the exam.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   18
+  ],
+  "relevant_spans": [
+   "Each registered candidate will be provided with a unique Enrolment ID.",
+   "The Enrolment ID will be needed for reference in all future communications pertaining to the examination."
+  ],
+  "evidence_groups": [
+   [
+    0
+   ],
+   [
+    1
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q056",
+  "question": "What are 'Recall' questions in GATE?",
+  "reference_answer": "Recall questions are based on facts, principles, formulae or laws of the discipline; the candidate should be able to answer them from memory or with at most a short computation.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   27
+  ],
+  "relevant_spans": [
+   "Recall: These questions are based on facts, principles, formulae or laws of the discipline.",
+   "The candidate is expected to be able to obtain the answer either from memory of the subject or at most from a short computation."
+  ],
+  "evidence_groups": [
+   [
+    0
+   ],
+   [
+    1
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q057",
+  "question": "What does the GATE score reflect?",
+  "reference_answer": "The GATE score reflects the candidate's relative performance level in a particular test paper.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   9
+  ],
+  "relevant_spans": [
+   "The GATE score reflects the relative performance level of the candidate in a particular test paper."
+  ],
+  "evidence_groups": [
+   [
+    0
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q058",
+  "question": "Why are the marks of multi-session GATE papers normalized?",
+  "reference_answer": "Normalization accounts for differences in the difficulty of the question papers across sessions. It assumes that the distribution of candidates' abilities is the same in every session, which is reasonable because many candidates take these papers and they are allotted to sessions randomly.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   31
+  ],
+  "relevant_spans": [
+   "a suitable normalization is applied to take into account any variation in the difficulty levels of the question papers across sessions.",
+   "The normalization is done based on the assumption that in multi-session GATE papers, the distribution of abilities of candidates is the same across the sessions."
+  ],
+  "evidence_groups": [
+   [
+    0
+   ],
+   [
+    1
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q059",
+  "question": "How are the qualifying marks for general category candidates determined?",
+  "reference_answer": "Qualifying marks for the general category are max(25, min(40, μ + σ)), where μ is the mean and σ the standard deviation of the marks of all candidates who appeared for the paper. So they lie between 25 and 40.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   32
+  ],
+  "relevant_spans": [
+   "Qualifying marks for GENERAL category = max(25, min(40, 𝜇+ 𝜎))",
+   "where 𝜇 is the mean and 𝜎 is the standard deviation of marks of all the candidates who appeared for the test paper."
+  ],
+  "evidence_groups": [
+   [
+    0
+   ],
+   [
+    1
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q060",
+  "question": "Does qualifying in GATE guarantee admission or a job?",
+  "reference_answer": "No. Qualifying GATE does not guarantee admission, scholarship or a job; admission and recruitment depend on the criteria of the admitting institute or the recruitment procedure of the employer.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   9,
+   33
+  ],
+  "relevant_spans": [
+   "Qualifying GATE does NOT guarantee admission, scholarship, or a job.",
+   "Qualifying in GATE examination does NOT guarantee admission, scholarship, or a job.",
+   "Admission to any institute or recruitment by an employer are fully dependent on the admission criteria of the admitting institute or the recruitment procedure of the employer, respectively."
+  ],
+  "evidence_groups": [
+   [
+    0,
+    1
+   ],
+   [
+    2
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q061",
+  "question": "How does a GATE-qualified candidate get a scholarship for a postgraduate programme?",
+  "reference_answer": "The candidate must first secure admission to a programme in a centrally funded institute through that institute's admission process; the scholarship or assistantship is then managed by the admitting institute.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   12
+  ],
+  "relevant_spans": [
+   "To avail financial assistance (scholarship/assistantship) for a postgraduate program, the candidate must first secure admission to a program in one of the centrally funded institutes",
+   "The management of the postgraduate scholarship/assistantship is also the responsibility of the admitting institute."
+  ],
+  "evidence_groups": [
+   [
+    0
+   ],
+   [
+    1
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q062",
+  "question": "What should I do if the application fee was debited from my account but GATE did not acknowledge the payment?",
+  "reference_answer": "The debited amount will be credited back to the same bank account within 15 working days. To finish the application before the deadline, start a new payment without waiting for that refund.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   25
+  ],
+  "relevant_spans": [
+   "then the money will be credited to the same bank account within 15 working days.",
+   "In case a payment confirmation has not been received, the candidate is advised to initiate a new payment without waiting for the refund of the earlier payment"
+  ],
+  "evidence_groups": [
+   [
+    0
+   ],
+   [
+    1
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q063",
+  "question": "How much does a female candidate pay in total to apply for two papers during the extended period?",
+  "reference_answer": "₹3000: the extended-period fee for a female candidate is ₹1500 per paper, and the fee for two papers is twice that of a single paper.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   2,
+   18
+  ],
+  "relevant_spans": [
+   "Gender / Category: Female/SC/ST/PwD@ | Regular period: ₹ 1000/- | Extended period: ₹ 1500/-",
+   "Extended Period** (Oct 6 – Oct 12, 2026): ₹ 1500",
+   "#For two papers, the fee payable is twice that of a single paper.",
+   "For two papers, the fee payable will be twice that of a single paper."
+  ],
+  "evidence_groups": [
+   [
+    0,
+    1
+   ],
+   [
+    2,
+    3
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q064",
+  "question": "If a candidate answers one 2-mark MCQ and one 2-mark MSQ wrongly, how many marks are deducted in total?",
+  "reference_answer": "2/3 of a mark: a wrong 2-mark MCQ costs 2/3 of a mark, and there is no negative marking for a wrong MSQ.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   8,
+   26,
+   27
+  ],
+  "relevant_spans": [
+   "Likewise, for a 2-mark MCQ, 2/3 will be deducted for a wrong answer.",
+   "Likewise, for 2-mark MCQ, 2/3 of a mark will be deducted for a wrong answer.",
+   "There is no negative marking for wrong answers to MSQ and NAT questions.",
+   "Note: There is NO negative marking for a wrong answer in MSQ."
+  ],
+  "evidence_groups": [
+   [
+    0,
+    1
+   ],
+   [
+    2,
+    3
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q065",
+  "question": "How much compensatory time do PwD candidates get, and what is the longest the exam can then last?",
+  "reference_answer": "PwD candidates get 20 minutes of compensatory time per hour, so the 3-hour exam can last at most four hours.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   8,
+   26
+  ],
+  "relevant_spans": [
+   "PwD candidates are eligible for compensatory time of 20 minutes per hour",
+   "All test papers of GATE 2027 will be of three hours duration (a maximum of four hours in case of candidates availing compensatory time)."
+  ],
+  "evidence_groups": [
+   [
+    0
+   ],
+   [
+    1
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q066",
+  "question": "Until when can a GATE 2027 scorecard be obtained by paying a fee, and how much is the fee?",
+  "reference_answer": "After the free download period, scorecards can be downloaded for ₹500 per test paper until December 31, 2027; from January 1, 2028 onward they are not issued.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   7,
+   32
+  ],
+  "relevant_spans": [
+   "Score Cards available for download by paying a fee of ₹500 per test paper TBA to December 31, 2027",
+   "From January 1, 2028 onward, scorecards will not be issued for GATE 2027 qualified candidates."
+  ],
+  "evidence_groups": [
+   [
+    0
+   ],
+   [
+    1
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q067",
+  "question": "Which institute organizes GATE 2027, and which court has exclusive jurisdiction over disputes about it?",
+  "reference_answer": "IIT Madras organizes GATE 2027, and the Madras High Court, Chennai, Tamil Nadu has exclusive jurisdiction over claims and disputes.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   9,
+   33
+  ],
+  "relevant_spans": [
+   "The Organizing Institute for GATE 2027 is Indian Institute of Technology Madras (IITM).",
+   "the Madras High Court, Chennai, Tamil Nadu shall have the exclusive jurisdiction to entertain and settle such disputes and claims."
+  ],
+  "evidence_groups": [
+   [
+    0
+   ],
+   [
+    1
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q068",
+  "question": "What happens to a candidate found with a mobile phone in the exam hall, and how long can a candidate involved in malpractice be banned?",
+  "reference_answer": "A candidate found in possession of a prohibited device such as a mobile phone is disqualified, whether or not it was used. A candidate involved in malpractice can be banned from GATE for the next 3 years.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [
+   26,
+   33
+  ],
+  "relevant_spans": [
+   "candidates found in possession of such devices will be disqualified regardless of whether they use them or not.",
+   "the GATE committee reserves the rights to ban the candidate from appearing in GATE for the next 3 years."
+  ],
+  "evidence_groups": [
+   [
+    0
+   ],
+   [
+    1
+   ]
+  ],
+  "answerable": true
+ },
+ {
+  "question_id": "Q069",
+  "question": "What minimum percentage of marks in the qualifying degree is required to be eligible for GATE 2027?",
+  "reference_answer": "I couldn't find that in the brochure.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [],
+  "relevant_spans": [],
+  "evidence_groups": [],
+  "answerable": false
+ },
+ {
+  "question_id": "Q070",
+  "question": "What is the full address of the GATE 2027 exam centre in Chennai?",
+  "reference_answer": "I couldn't find that in the brochure.",
+  "document_ids": [
+   "doc_001"
+  ],
+  "relevant_pages": [],
+  "relevant_spans": [],
+  "evidence_groups": [],
+  "answerable": false
+ }
+]

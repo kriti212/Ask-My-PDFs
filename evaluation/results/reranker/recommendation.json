@@ -1,0 +1,53 @@
+{
+  "timestamp": "2026-12-29T18:49:24",
+  "keep_reranker": true,
+  "significant_gains": [
+    "ndcg@5",
+    "precision@5"
+  ],
+  "significant_recall@5_loss": false,
+  "paired_tests_R2_vs_R1": {
+    "recall@5": {
+      "wins": 2,
+      "losses": 0,
+      "ties": 62,
+      "p": 0.5
+    },
+    "precision@5": {
+      "wins": 9,
+      "losses": 0,
+      "ties": 55,
+      "p": 0.0039
+    },
+    "mrr@5": {
+      "wins": 9,
+      "losses": 2,
+      "ties": 53,
+      "p": 0.0654
+    },
+    "ndcg@5": {
+      "wins": 20,
+      "losses": 6,
+      "ties": 38,
+      "p": 0.0094
+    },
+    "recall@3": {
+      "wins": 3,
+      "losses": 0,
+      "ties": 61,
+      "p": 0.25
+    },
+    "precision@1": {
+      "wins": 9,
+      "losses": 2,
+      "ties": 53,
+      "p": 0.0654
+    }
+  },
+  "rerank_seconds_mean": 1.75,
+  "answer_seconds_median_previous_run": 8.65,
+  "rerank_share_of_answer_time": 0.203,
+  "rule": "Rule fixed before running:\n- Keep the re-ranker if, against R1 on the same pools, it improves at least one of MRR@5,\n  nDCG@5, Precision@5 or Recall@3 (the top 3 go to the LLM) with a paired sign test\n  p < SIGNIFICANCE, and does not reduce Recall@5 with p < SIGNIFICANCE.\n- Otherwise disable it: without a confirmed gain its latency is pure cost.\nLatency is reported against the measured time to answer a question, not used as a threshold.",
+  "status": "evaluation recommendation only; config.py is unchanged",
+  "results": "evaluation\\results\\reranker\\20261229-184924"
+}

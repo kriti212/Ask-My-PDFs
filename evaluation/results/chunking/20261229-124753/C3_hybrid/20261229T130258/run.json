@@ -1,0 +1,198 @@
+{
+  "experiment_id": "C3_hybrid",
+  "description": "larger chunks; retriever: production",
+  "timestamp": "2026-12-29T13:02:58",
+  "configuration": {
+    "chunking": {
+      "chunker": "strict",
+      "chunk_tokens": 500,
+      "overlap_tokens": 50,
+      "token_counter": "BAAI/bge-small-en-v1.5 tokenizer",
+      "index_folder": "C3-strict-500-50"
+    },
+    "retrieval": {
+      "variant": "production",
+      "first_stage": "hybrid: BGE dense + BM25, RRF fusion",
+      "search_k": 20,
+      "rerank_candidates": 15,
+      "reranker": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+      "llm_top_k": 3
+    },
+    "evaluation": {
+      "k_values": [
+        1,
+        3,
+        5,
+        10
+      ],
+      "relevance": {
+        "method": "span token coverage by shared n-grams",
+        "threshold": 0.5,
+        "ngram": 3,
+        "manual_labels": 0
+      }
+    }
+  },
+  "dataset_version": {
+    "file": "ground_truth.json",
+    "sha256": "ab612827f74d",
+    "records": 70,
+    "answerable": 64
+  },
+  "chunk_stats": {
+    "chunks": 472,
+    "prose_chunks": 247,
+    "table_row_chunks": 225,
+    "distinct_contexts": 277,
+    "search_text_tokens": {
+      "mean": 198.2,
+      "median": 103.5,
+      "min": 11,
+      "max": 500
+    },
+    "context_tokens": {
+      "mean": 319.6,
+      "median": 355,
+      "min": 11,
+      "max": 500
+    },
+    "context_chars": {
+      "mean": 1489.8,
+      "median": 1560,
+      "min": 43,
+      "max": 2865
+    },
+    "over_limit": {
+      "search_text": 0,
+      "context": 0,
+      "worst_excess_tokens": 0
+    },
+    "over_embedding_limit": 0,
+    "overlap": {
+      "prose_boundaries": 119,
+      "boundaries_with_overlap": 46,
+      "share_with_overlap": 0.387,
+      "mean_overlap_tokens_when_present": 28.2
+    }
+  },
+  "indexing": {
+    "chunking_seconds": 1.37,
+    "embedding_seconds": 57.29,
+    "faiss_seconds": 0.0,
+    "load_and_bm25_seconds": 0.1,
+    "total_seconds": 58.76
+  },
+  "summary": {
+    "metrics": {
+      "all answerable": {
+        "questions": 64,
+        "precision@1": 0.8906,
+        "recall@1": 0.8307,
+        "mrr@1": 0.8906,
+        "ndcg@1": 0.8906,
+        "precision@3": 0.5677,
+        "recall@3": 1.0,
+        "mrr@3": 0.9427,
+        "ndcg@3": 0.9236,
+        "precision@5": 0.375,
+        "recall@5": 1.0,
+        "mrr@5": 0.9427,
+        "ndcg@5": 0.9038,
+        "precision@10": 0.2063,
+        "recall@10": 1.0,
+        "mrr@10": 0.9427,
+        "ndcg@10": 0.9076
+      },
+      "single-fact (1 group)": {
+        "questions": 35,
+        "precision@1": 0.8,
+        "recall@1": 0.8,
+        "mrr@1": 0.8,
+        "ndcg@1": 0.8,
+        "precision@3": 0.5143,
+        "recall@3": 1.0,
+        "mrr@3": 0.8952,
+        "ndcg@3": 0.8995,
+        "precision@5": 0.3371,
+        "recall@5": 1.0,
+        "mrr@5": 0.8952,
+        "ndcg@5": 0.8851,
+        "precision@10": 0.1829,
+        "recall@10": 1.0,
+        "mrr@10": 0.8952,
+        "ndcg@10": 0.8823
+      },
+      "multi-fact (2+ groups)": {
+        "questions": 29,
+        "precision@1": 1.0,
+        "recall@1": 0.8678,
+        "mrr@1": 1.0,
+        "ndcg@1": 1.0,
+        "precision@3": 0.6322,
+        "recall@3": 1.0,
+        "mrr@3": 1.0,
+        "ndcg@3": 0.9526,
+        "precision@5": 0.4207,
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "ndcg@5": 0.9264,
+        "precision@10": 0.2345,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@10": 0.9381
+      }
+    },
+    "counts": {
+      "questions": 70,
+      "answerable": 64,
+      "unanswerable": 6,
+      "mean_retrieved": 9.6429,
+      "mean_relevant_retrieved@1": 0.8906,
+      "mean_relevant_retrieved@3": 1.7031,
+      "mean_relevant_retrieved@5": 1.875,
+      "mean_relevant_retrieved@10": 2.0625,
+      "mean_relevant_in_index": 2.375,
+      "answerable_with_no_relevant_chunk": [],
+      "answerable_with_unreachable_groups": [],
+      "questions_retrieving_fewer_than_k": [
+        "Q001",
+        "Q002",
+        "Q006",
+        "Q013",
+        "Q018",
+        "Q048",
+        "Q049",
+        "Q050",
+        "Q058",
+        "Q060",
+        "Q069"
+      ]
+    },
+    "latency_ms": {
+      "search": {
+        "mean": 37.4,
+        "median": 35.0,
+        "p95": 59.1,
+        "max": 83.5
+      },
+      "rerank": {
+        "mean": 1803.7,
+        "median": 1860.7,
+        "p95": 2350.1,
+        "max": 4767.9
+      },
+      "total": {
+        "mean": 1841.1,
+        "median": 1898.1,
+        "p95": 2398.8,
+        "max": 4806.9
+      }
+    },
+    "unanswerable": {
+      "note": "Retrieval always returns chunks; no score threshold rejects unanswerable questions.",
+      "mean_top_rerank_score": 1.6448,
+      "mean_top_rerank_score_answerable": 5.2523
+    },
+    "mean_llm_context_tokens": 939.1
+  }
+}

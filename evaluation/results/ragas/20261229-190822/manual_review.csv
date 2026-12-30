@@ -1,0 +1,17 @@
+question_id,question_type,manual_verdict,supported_by_contexts,notes
+Q001,factual,correct,yes,Rs 1000 per paper; also names the regular period dates
+Q007,factual,correct,yes,2/3 mark; RAGAS faithfulness 0.50 is a judge false negative
+Q016,factual,incomplete,yes,Gives XL5 only; XE6 was in context 2 but omitted (generation problem; retrieval was fine)
+Q032,factual,correct,yes,All Compiler Design topics listed
+Q052,conceptual,correct,yes,Complete; adds true marking rules from the same page; RAGAS correctness 0.36 penalises the extra detail
+Q053,conceptual,correct,yes,Complete but long; RAGAS correctness 0.48 penalises the extra detail
+Q057,conceptual,correct,yes,Near-verbatim
+Q058,conceptual,correct,yes,Reason and assumption both given
+Q063,multi_hop,correct,yes,Rs 1500 x 2 = Rs 3000 combined from two chunks; faithfulness 0.67 is a judge false negative
+Q064,multi_hop,correct,yes,2/3 for MCQ and 0 for MSQ; no page citation; faithfulness 0.50 is a judge false negative
+Q065,multi_hop,correct,yes,20 min per hour and at most four hours; faithfulness 0.50 is a judge false negative
+Q066,multi_hop,mostly correct,yes,Rs 500 until 31 Dec 2027; omits that scorecards are not issued from 1 Jan 2028 (was in context 1)
+Q047,unanswerable,no refusal (tangential),yes,States JAM 2027 is organised by IIT Kharagpur (true; page 14) instead of saying the date is not in the brochure; nothing invented
+Q049,unanswerable,correct refusal,n/a,Exact refusal; RAGAS faithfulness 0.00 for this refusal but 1.00 for the identical refusal on Q069
+Q069,unanswerable,correct refusal,n/a,Exact refusal
+Q070,unanswerable,no refusal (misleading),yes,Gives the IIT Madras zonal office phone number (true; page 11) for a question about an exam centre address; could be read as the centre contact

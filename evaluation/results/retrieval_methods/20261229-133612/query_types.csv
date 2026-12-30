@@ -1,0 +1,43 @@
+﻿group,method,stage,questions,recall@5,mrr@5,ndcg@5
+Word overlap low (<0.40) (n=21),bm25,candidates,21,0.9524,0.8048,0.8365
+Word overlap low (<0.40) (n=21),bm25,final,21,1.0,1.0,0.9626
+Word overlap low (<0.40) (n=21),dense,candidates,21,1.0,0.9762,0.9389
+Word overlap low (<0.40) (n=21),dense,final,21,1.0,1.0,0.9758
+Word overlap low (<0.40) (n=21),hybrid,candidates,21,1.0,0.9286,0.9074
+Word overlap low (<0.40) (n=21),hybrid,final,21,1.0,1.0,0.9758
+Word overlap medium (n=21),bm25,candidates,21,0.9524,0.8413,0.8008
+Word overlap medium (n=21),bm25,final,21,0.9762,0.9444,0.862
+Word overlap medium (n=21),dense,candidates,21,0.9048,0.869,0.8055
+Word overlap medium (n=21),dense,final,21,0.9524,0.9206,0.8539
+Word overlap medium (n=21),hybrid,candidates,21,0.9524,0.9167,0.8524
+Word overlap medium (n=21),hybrid,final,21,1.0,0.9444,0.8708
+Word overlap high (>=0.60) (n=22),bm25,candidates,22,1.0,0.8879,0.8197
+Word overlap high (>=0.60) (n=22),bm25,final,22,1.0,1.0,0.918
+Word overlap high (>=0.60) (n=22),dense,candidates,22,0.8939,0.803,0.6848
+Word overlap high (>=0.60) (n=22),dense,final,22,0.9545,0.9545,0.8403
+Word overlap high (>=0.60) (n=22),hybrid,candidates,22,1.0,0.9091,0.8104
+Word overlap high (>=0.60) (n=22),hybrid,final,22,1.0,1.0,0.9121
+Has code or number (n=20),bm25,candidates,20,1.0,0.9417,0.9282
+Has code or number (n=20),bm25,final,20,1.0,1.0,0.9582
+Has code or number (n=20),dense,candidates,20,0.9,0.85,0.8029
+Has code or number (n=20),dense,final,20,0.95,0.95,0.8836
+Has code or number (n=20),hybrid,candidates,20,1.0,0.9292,0.892
+Has code or number (n=20),hybrid,final,20,1.0,1.0,0.9516
+No code or number (n=44),bm25,candidates,44,0.9545,0.8015,0.7693
+No code or number (n=44),bm25,final,44,0.9886,0.9735,0.8943
+No code or number (n=44),dense,candidates,44,0.947,0.8958,0.81
+No code or number (n=44),dense,final,44,0.9773,0.9621,0.8918
+No code or number (n=44),hybrid,candidates,44,0.9773,0.9129,0.8396
+No code or number (n=44),hybrid,final,44,1.0,0.9735,0.9048
+Multi-fact (n=29),bm25,candidates,29,0.931,0.8517,0.7898
+Multi-fact (n=29),bm25,final,29,0.9828,1.0,0.8967
+Multi-fact (n=29),dense,candidates,29,0.8851,0.8305,0.7315
+Multi-fact (n=29),dense,final,29,0.931,0.931,0.8267
+Multi-fact (n=29),hybrid,candidates,29,0.9655,0.8994,0.8127
+Multi-fact (n=29),hybrid,final,29,1.0,1.0,0.9081
+Single-fact (n=35),bm25,candidates,35,1.0,0.84,0.8432
+Single-fact (n=35),bm25,final,35,1.0,0.9667,0.9289
+Single-fact (n=35),dense,candidates,35,0.9714,0.9238,0.871
+Single-fact (n=35),dense,final,35,1.0,0.981,0.9411
+Single-fact (n=35),hybrid,candidates,35,1.0,0.9333,0.8918
+Single-fact (n=35),hybrid,final,35,1.0,0.9667,0.9289

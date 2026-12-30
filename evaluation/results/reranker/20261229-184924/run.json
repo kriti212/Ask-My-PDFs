@@ -1,0 +1,305 @@
+{
+  "timestamp": "2026-12-29T18:49:24",
+  "dataset_version": {
+    "file": "ground_truth.json",
+    "sha256": "ab612827f74d",
+    "records": 70,
+    "answerable": 64
+  },
+  "fixed": {
+    "chunking": "C1 strict 350/50",
+    "retrieval": "hybrid",
+    "rrf_k": 60,
+    "pool": 20,
+    "final_top": 5,
+    "reranker": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "relevance": {
+      "method": "span token coverage by shared n-grams",
+      "threshold": 0.5,
+      "ngram": 3,
+      "manual_labels": 0
+    },
+    "timing_repeats": 3
+  },
+  "harness_check": "20/20",
+  "index": {
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "chunks": 554,
+    "embedding_seconds": 51.51,
+    "faiss_seconds": 0.0,
+    "bm25_build_seconds": 0.036,
+    "cache": "hit"
+  },
+  "summary": {
+    "R1": {
+      "config": "R1",
+      "questions": 64,
+      "recall@5": 0.9844,
+      "precision@5": 0.3594,
+      "mrr@5": 0.918,
+      "ndcg@5": 0.856,
+      "recall@3": 0.9688,
+      "precision@1": 0.8594,
+      "recall@1": 0.8073,
+      "ndcg@3": 0.8634,
+      "candidate_recall@20": 1.0,
+      "first_stage_ms_mean": 40.4664,
+      "rerank_ms_mean": 0,
+      "latency_ms_mean": 40.5
+    },
+    "R2": {
+      "config": "R2",
+      "questions": 64,
+      "recall@5": 1.0,
+      "precision@5": 0.4,
+      "mrr@5": 0.9818,
+      "ndcg@5": 0.9285,
+      "recall@3": 1.0,
+      "precision@1": 0.9688,
+      "recall@1": 0.9089,
+      "ndcg@3": 0.9301,
+      "candidate_recall@20": 1.0,
+      "first_stage_ms_mean": 40.4664,
+      "rerank_ms_mean": 1754.1471,
+      "latency_ms_mean": 1794.6
+    },
+    "R2_top10": {
+      "config": "R2_top10",
+      "questions": 64,
+      "recall@5": 0.9922,
+      "precision@5": 0.3813,
+      "mrr@5": 0.9818,
+      "ndcg@5": 0.9142,
+      "recall@3": 0.9922,
+      "precision@1": 0.9688,
+      "recall@1": 0.9089,
+      "ndcg@3": 0.9227,
+      "candidate_recall@20": 1.0,
+      "first_stage_ms_mean": 40.4664,
+      "rerank_ms_mean": 767.9214,
+      "latency_ms_mean": 808.4
+    },
+    "R2_top15": {
+      "config": "R2_top15",
+      "questions": 64,
+      "recall@5": 1.0,
+      "precision@5": 0.3875,
+      "mrr@5": 0.9818,
+      "ndcg@5": 0.9194,
+      "recall@3": 1.0,
+      "precision@1": 0.9688,
+      "recall@1": 0.9089,
+      "ndcg@3": 0.9264,
+      "candidate_recall@20": 1.0,
+      "first_stage_ms_mean": 40.4664,
+      "rerank_ms_mean": 1220.9671,
+      "latency_ms_mean": 1261.4
+    }
+  },
+  "latency_ms": {
+    "first_stage": {
+      "mean": 40.5,
+      "median": 40.1,
+      "p95": 53.1,
+      "max": 65.8
+    },
+    "rerank_top20": {
+      "mean": 1754.1,
+      "median": 1753.8,
+      "p95": 1980.9,
+      "max": 2002.8
+    },
+    "end_to_end_R1": {
+      "mean": 40.5,
+      "median": 40.1,
+      "p95": 53.1,
+      "max": 65.8
+    },
+    "end_to_end_R2": {
+      "mean": 1794.6,
+      "median": 1795.9,
+      "p95": 2026.7,
+      "max": 2047.5
+    }
+  },
+  "query_types": [
+    {
+      "group": "Word overlap low (<0.40) (n=21)",
+      "questions": 21,
+      "R1_mrr@5": 0.9286,
+      "R1_ndcg@5": 0.9074,
+      "R1_precision@5": 0.3429,
+      "R1_recall@5": 1.0,
+      "R2_mrr@5": 1.0,
+      "R2_ndcg@5": 0.9758,
+      "R2_precision@5": 0.3714,
+      "R2_recall@5": 1.0,
+      "mrr@5_gain": 0.0714,
+      "improved": 3,
+      "worsened": 0
+    },
+    {
+      "group": "Word overlap medium (n=21)",
+      "questions": 21,
+      "R1_mrr@5": 0.9167,
+      "R1_ndcg@5": 0.8524,
+      "R1_precision@5": 0.3524,
+      "R1_recall@5": 0.9524,
+      "R2_mrr@5": 0.9444,
+      "R2_ndcg@5": 0.884,
+      "R2_precision@5": 0.3905,
+      "R2_recall@5": 1.0,
+      "mrr@5_gain": 0.0277,
+      "improved": 3,
+      "worsened": 2
+    },
+    {
+      "group": "Word overlap high (>=0.60) (n=22)",
+      "questions": 22,
+      "R1_mrr@5": 0.9091,
+      "R1_ndcg@5": 0.8104,
+      "R1_precision@5": 0.3818,
+      "R1_recall@5": 1.0,
+      "R2_mrr@5": 1.0,
+      "R2_ndcg@5": 0.9257,
+      "R2_precision@5": 0.4364,
+      "R2_recall@5": 1.0,
+      "mrr@5_gain": 0.0909,
+      "improved": 3,
+      "worsened": 0
+    },
+    {
+      "group": "Has code or number (n=20)",
+      "questions": 20,
+      "R1_mrr@5": 0.9292,
+      "R1_ndcg@5": 0.892,
+      "R1_precision@5": 0.35,
+      "R1_recall@5": 1.0,
+      "R2_mrr@5": 1.0,
+      "R2_ndcg@5": 0.9582,
+      "R2_precision@5": 0.37,
+      "R2_recall@5": 1.0,
+      "mrr@5_gain": 0.0708,
+      "improved": 2,
+      "worsened": 0
+    },
+    {
+      "group": "No code or number (n=44)",
+      "questions": 44,
+      "R1_mrr@5": 0.9129,
+      "R1_ndcg@5": 0.8396,
+      "R1_precision@5": 0.3636,
+      "R1_recall@5": 0.9773,
+      "R2_mrr@5": 0.9735,
+      "R2_ndcg@5": 0.915,
+      "R2_precision@5": 0.4136,
+      "R2_recall@5": 1.0,
+      "mrr@5_gain": 0.0606,
+      "improved": 7,
+      "worsened": 2
+    },
+    {
+      "group": "Multi-fact (n=29)",
+      "questions": 29,
+      "R1_mrr@5": 0.8994,
+      "R1_ndcg@5": 0.8127,
+      "R1_precision@5": 0.3793,
+      "R1_recall@5": 0.9655,
+      "R2_mrr@5": 1.0,
+      "R2_ndcg@5": 0.9221,
+      "R2_precision@5": 0.4414,
+      "R2_recall@5": 1.0,
+      "mrr@5_gain": 0.1006,
+      "improved": 5,
+      "worsened": 0
+    },
+    {
+      "group": "Single-fact (n=35)",
+      "questions": 35,
+      "R1_mrr@5": 0.9333,
+      "R1_ndcg@5": 0.8918,
+      "R1_precision@5": 0.3429,
+      "R1_recall@5": 1.0,
+      "R2_mrr@5": 0.9667,
+      "R2_ndcg@5": 0.9337,
+      "R2_precision@5": 0.3657,
+      "R2_recall@5": 1.0,
+      "mrr@5_gain": 0.0334,
+      "improved": 4,
+      "worsened": 2
+    }
+  ],
+  "question_changes": {
+    "improved_mrr@5": [
+      "Q004",
+      "Q020",
+      "Q023",
+      "Q026",
+      "Q029",
+      "Q034",
+      "Q045",
+      "Q055",
+      "Q057"
+    ],
+    "worsened_mrr@5": [
+      "Q031",
+      "Q053"
+    ],
+    "lost_recall@5": [],
+    "gained_recall@5": [
+      "Q063",
+      "Q065"
+    ]
+  },
+  "recommendation": {
+    "keep_reranker": true,
+    "significant_gains": [
+      "ndcg@5",
+      "precision@5"
+    ],
+    "significant_recall@5_loss": false,
+    "paired_tests_R2_vs_R1": {
+      "recall@5": {
+        "wins": 2,
+        "losses": 0,
+        "ties": 62,
+        "p": 0.5
+      },
+      "precision@5": {
+        "wins": 9,
+        "losses": 0,
+        "ties": 55,
+        "p": 0.0039
+      },
+      "mrr@5": {
+        "wins": 9,
+        "losses": 2,
+        "ties": 53,
+        "p": 0.0654
+      },
+      "ndcg@5": {
+        "wins": 20,
+        "losses": 6,
+        "ties": 38,
+        "p": 0.0094
+      },
+      "recall@3": {
+        "wins": 3,
+        "losses": 0,
+        "ties": 61,
+        "p": 0.25
+      },
+      "precision@1": {
+        "wins": 9,
+        "losses": 2,
+        "ties": 53,
+        "p": 0.0654
+      }
+    },
+    "rerank_seconds_mean": 1.75,
+    "answer_seconds_median_previous_run": 8.65,
+    "rerank_share_of_answer_time": 0.203,
+    "rule": "Rule fixed before running:\n- Keep the re-ranker if, against R1 on the same pools, it improves at least one of MRR@5,\n  nDCG@5, Precision@5 or Recall@3 (the top 3 go to the LLM) with a paired sign test\n  p < SIGNIFICANCE, and does not reduce Recall@5 with p < SIGNIFICANCE.\n- Otherwise disable it: without a confirmed gain its latency is pure cost.\nLatency is reported against the measured time to answer a question, not used as a threshold.",
+    "status": "evaluation recommendation only; config.py is unchanged"
+  }
+}
